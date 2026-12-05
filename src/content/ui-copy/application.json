@@ -37,7 +37,7 @@
       "reviewed": false
     },
     "apply.lead": {
-      "value": "အီးမေးလ်လိပ်စာကို ပေးထားပါ။ မိမိအဆင့်၊ အဆင်ပြေတဲ့အချိန်နဲ့ သင်တန်းကြေးကို ဆွေးနွေးပါမယ်။",
+      "value": "Facebook Messenger ကနေ ကိုရီးယားစာသင်တန်းအကြောင်း မေးလို့ရပါတယ်။ လျှောက်လွှာ ဖြည့်စရာမလိုပါဘူး။",
       "reviewed": false
     },
     "apply.name": {
@@ -93,7 +93,7 @@
       "reviewed": false
     },
     "apply.facebook": {
-      "value": "Facebook Messenger",
+      "value": "Facebook Messenger မှာ မေးမြန်းရန်",
       "reviewed": false
     },
     "apply.tiktok": {
@@ -149,7 +149,7 @@
       "reviewed": false
     },
     "apply.direct": {
-      "value": "တိုက်ရိုက်ဆက်သွယ်ရန်",
+      "value": "Messenger ဖွင့်လို့မရရင်",
       "reviewed": false
     },
     "apply.nojs": {
@@ -213,11 +213,11 @@
       "reviewed": false
     },
     "apply.reply": {
-      "value": "လျှောက်ထားပြီး ၂၄ နာရီအတွင်း အီးမေးလ်ဖြင့် ဆက်သွယ်ပါမယ်",
+      "value": "စိတ်ဝင်စားတဲ့သင်တန်း၊ လက်ရှိ ကိုရီးယားစာအဆင့်နဲ့ အဆင်ပြေတဲ့အချိန်ကို မက်ဆေ့ချ်နဲ့ ပို့ပေးပါ။ ဘယ်သင်တန်း ရွေးရမလဲ မသေချာရင် ကူညီရွေးပေးပါမယ်။",
       "reviewed": false
     },
     "apply.learningSection": {
-      "value": "သင်ယူလိုသည့်သင်တန်း",
+      "value": "သင်တန်းအကြောင်း စတင်ဆွေးနွေးရန်",
       "reviewed": false
     },
     "apply.contactSection": {
