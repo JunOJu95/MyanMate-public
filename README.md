@@ -48,8 +48,8 @@ npm run preview  # 빌드 미리보기
 ## 배포/운영 메모
 
 1. **호스팅**: Vercel 프로덕션 도메인 `https://www.myanmate.com/` 기준. `https://myanmate.com/`은 `www`로 리다이렉트합니다.
-2. **문의 폼**: [Web3Forms](https://web3forms.com)를 통해 MyanMate Gmail 받은편지함으로 전달됩니다. 운영 키를 바꿀 때는 `.env`의 `PUBLIC_WEB3FORMS_KEY`와 Vercel 환경변수를 함께 확인하세요.
-3. **Messenger**: 문의 페이지의 Facebook Messenger 링크가 보조 문의 경로입니다. 모바일 실기기에서 앱/브라우저 이동을 같이 확인하세요.
+2. **수업 문의**: `/apply`와 `/contact`는 페이스북 메신저로 연결합니다. 예전 이메일 신청서는 더 이상 노출하지 않습니다. 메신저를 열 수 없는 학습자에게는 이메일 연락처를 안내합니다.
+3. **Messenger**: `src/config/launch.ts`의 링크를 바꿀 때는 모바일 앱·브라우저에서 페이지 연결을 확인합니다. `class_messenger_click`은 버튼 클릭만 집계하며 메시지 도착이나 등록을 뜻하지 않습니다.
 4. **Keystatic 운영 어드민**: 프로덕션에서는 GitHub storage를 사용합니다. `/keystatic/branch/main`에서 GitHub 로그인, 저장, GitHub 커밋 생성, Vercel 재배포 반영까지 확인해야 합니다. 초안과 원본 이미지 보호를 위해 운영 저장소는 **Private** 이어야 하며, 공동창업자는 해당 저장소의 Write 권한과 Keystatic GitHub App 접근 권한이 필요합니다.
    - 후기를 본인만 관리하려면 저장소의 Write 권한과 Keystatic GitHub App 접근 권한을 본인 계정으로 제한하세요. 사이트 방문자에게는 후기 편집 UI가 없습니다. 운영 중 후기 변경은 자동 병합되지 않으므로 본인이 공개 동의를 확인한 뒤 PR을 병합해야 합니다.
 5. **Analytics**: Vercel Web Analytics가 연결되어 있습니다. Google Analytics 4도 사용할 수 있으며, `.env`와 Vercel 환경변수에 `PUBLIC_GA_MEASUREMENT_ID=G-...`를 설정하면 모든 페이지에 GA 태그가 삽입됩니다.
