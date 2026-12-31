@@ -87,9 +87,9 @@ sections:
           ko: 고용노동부 근로계약 안내
           my: အလုပ်သမားဝန်ကြီးဌာန၏ အလုပ်စာချုပ်လမ်းညွှန်
         body:
-          en: Use the Ministry of Employment and Labor guide to see the main fields in a standard written contract. MyanMate does not interpret or complete a contract for you.
-          ko: 표준 서면 계약서에 들어가는 주요 항목은 고용노동부 공식 안내에서 확인하세요. MyanMate는 계약 내용을 판단하거나 작성하지 않습니다.
-          my: စံစာဖြင့်အလုပ်စာချုပ်တွင် ပါဝင်သော အဓိကအချက်များကို အလုပ်သမားဝန်ကြီးဌာန၏ တရားဝင်လမ်းညွှန်တွင် စစ်ဆေးပါ။ MyanMate သည် စာချုပ်အကြောင်းအရာကို ဆုံးဖြတ်ခြင်း သို့မဟုတ် ရေးသားခြင်းမပြုပါ။
+          en: Use the Ministry of Employment and Labor guide to see the main fields in a standard written contract. Roadie does not interpret or complete a contract for you.
+          ko: 표준 서면 계약서에 들어가는 주요 항목은 고용노동부 공식 안내에서 확인하세요. Roadie는 계약 내용을 판단하거나 작성하지 않습니다.
+          my: စံစာဖြင့်အလုပ်စာချုပ်တွင် ပါဝင်သော အဓိကအချက်များကို အလုပ်သမားဝန်ကြီးဌာန၏ တရားဝင်လမ်းညွှန်တွင် စစ်ဆေးပါ။ Roadie သည် စာချုပ်အကြောင်းအရာကို ဆုံးဖြတ်ခြင်း သို့မဟုတ် ရေးသားခြင်းမပြုပါ။
         href: https://www.moel.go.kr/mainpop2.do
   - icon: list
     title:
@@ -127,7 +127,7 @@ sections:
           ko: 공식 노동 상담 확인
           my: တရားဝင်အလုပ်သမားအကြံပေးလမ်းကြောင်း
         body:
-          en: If an explanation is unavailable or unpaid wages are suspected, organize the facts and dates and contact the Ministry of Employment and Labor’s Labor Portal or 1350 yourself. MyanMate does not decide whether a violation occurred or handle a complaint.
-          ko: 설명을 받지 못했거나 임금 미지급이 의심되면 사실과 날짜를 정리해 노동포털 또는 고용노동부 1350에 직접 문의하세요. MyanMate는 위법 여부를 판단하거나 민원을 처리하지 않습니다.
-          my: ရှင်းပြချက်မရခြင်း သို့မဟုတ် လစာမပေးမှုကို သံသယရှိပါက အချက်အလက်နှင့်ရက်စွဲများကို စုစည်းပြီး အလုပ်သမား Portal သို့မဟုတ် အလုပ်သမားဝန်ကြီးဌာန 1350 ကို ကိုယ်တိုင်ဆက်သွယ်ပါ။ MyanMate သည် ဥပဒေချိုးဖောက်မှုကို ဆုံးဖြတ်ခြင်း သို့မဟုတ် တိုင်ကြားမှုကို ကိုင်တွယ်ခြင်းမပြုပါ။
+          en: If an explanation is unavailable or unpaid wages are suspected, organize the facts and dates and contact the Ministry of Employment and Labor’s Labor Portal or 1350 yourself. Roadie does not decide whether a violation occurred or handle a complaint.
+          ko: 설명을 받지 못했거나 임금 미지급이 의심되면 사실과 날짜를 정리해 노동포털 또는 고용노동부 1350에 직접 문의하세요. Roadie는 위법 여부를 판단하거나 민원을 처리하지 않습니다.
+          my: ရှင်းပြချက်မရခြင်း သို့မဟုတ် လစာမပေးမှုကို သံသယရှိပါက အချက်အလက်နှင့်ရက်စွဲများကို စုစည်းပြီး အလုပ်သမား Portal သို့မဟုတ် အလုပ်သမားဝန်ကြီးဌာန 1350 ကို ကိုယ်တိုင်ဆက်သွယ်ပါ။ Roadie သည် ဥပဒေချိုးဖောက်မှုကို ဆုံးဖြတ်ခြင်း သို့မဟုတ် တိုင်ကြားမှုကို ကိုင်တွယ်ခြင်းမပြုပါ။
         href: https://labor.moel.go.kr/minwonSysInfo/wagesolway.do

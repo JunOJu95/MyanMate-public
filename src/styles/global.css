@@ -1,6 +1,6 @@
 /* =========================================================================
-   MyanMate — design system
-   Extracted from the MyanMate mid-fi design spec.
+   Roadie — design system
+   Extracted from the Roadie mid-fi design spec.
    Clay palette · warm paper · 3-tier buttons · per-language fonts.
    Mockup-only scaffolding (phone/browser frames, legend, flow map, skeletons,
    tweaks panel) is intentionally NOT ported — only the product design system.
@@ -2203,6 +2203,30 @@ body.lang-my .blog-see-more{font-family:'Noto Sans Myanmar','Padauk',sans-serif;
 .post-prose[lang="my"] li{font-size:16px;line-height:2;}
 .post-prose a{color:var(--brand-strong);font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}
 .post-prose img{width:100%;height:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;}
+/* Keep the original charts intact, including the small print under each table. */
+.post-prose p:has(> img[src*="/student-part-time-work-permit/"]:only-child){
+  position:relative;
+  container-type:inline-size;
+  margin:28px 0;
+}
+.post-prose p:has(> img[src*="/student-part-time-work-permit/"]:only-child) img{
+  display:block;
+  margin:0;
+}
+.post-prose p:has(> img[src*="/student-part-time-work-permit/"]:only-child)::after{
+  content:var(--publisher);
+  position:absolute;
+  inset:0 0 auto auto;
+  display:grid;
+  place-items:center;
+  width:17%;
+  height:5.3cqw;
+  background:var(--brand-strong);
+  color:white;
+  border-radius:0 8px 0 1.5cqw;
+  font:700 3cqw/1 system-ui,sans-serif;
+  pointer-events:none;
+}
 .post-prose blockquote{margin:28px 0;padding:18px 20px;border-left:3px solid var(--brand);background:var(--brand-tint);color:var(--ink-soft);}
 .post-prose blockquote p:last-child{margin-bottom:0;}
 .post-prose hr{margin:36px 0;border:0;border-top:1px solid var(--line-strong);}

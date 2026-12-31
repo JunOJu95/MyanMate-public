@@ -15,7 +15,7 @@ const definitions = [
   ['blog', '블로그 화면', '/blog'],
   ['reviews', '후기 화면', '/reviews'],
   ['contact', '문의 화면', '/contact'],
-  ['about', 'MyanMate 소개', '/about'],
+  ['about', 'Roadie 소개', '/about'],
   ['guides', '정보 · 가이드 화면', '/guides'],
   ['services', '기존 서비스 화면', '/services'],
   ['legacyHome', '이전 화면 문구 · 보관용', '/'],

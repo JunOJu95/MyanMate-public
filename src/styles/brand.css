@@ -1,4 +1,4 @@
-/* MyanMate's original cream and terracotta palette, shared by public pages. */
+/* Roadie's original cream and terracotta palette, shared by public pages. */
 :root:root {
  --bg:#f1ece3;--paper:#fff;--surface:#fff;--surface-muted:#faf1ea;--surface-accent:#f6e7df;
  --ink:#2c2a25;--ink-soft:#6f685c;--ink-faint:#756c60;--ink-panel:#2c2a25;--ink-panel-soft:#6f685c;
@@ -20,7 +20,7 @@ body :is(input,select,textarea,button){font-family:inherit;}
 body .bar{--nav-height:80px;padding:0;background:#fff;border-bottom:1px solid var(--line);backdrop-filter:none;}
 .bar .bar-inner{min-height:80px;gap:24px;max-width:1408px;padding-inline:64px;}
 .bar .logo,.foot .logo{display:inline-flex;flex-direction:row;align-items:center;gap:10px;color:var(--ink);font:800 26px/1.1 system-ui,sans-serif;letter-spacing:-.9px;white-space:nowrap;}
-.bar .logo-mark,.foot .logo-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:8px;background:var(--brand);color:#fff;font:750 26px/1 system-ui,sans-serif;}
+.bar .logo-mark,.foot .logo-mark{display:block;width:36px;height:36px;background:none;border-radius:0;}
 .bar .logo-type{display:block;}
 .bar .grow{display:none;}
 .bar .nav-links{display:flex;gap:28px;margin-left:24px;}
@@ -45,7 +45,7 @@ body .foot{padding:58px 0 28px;background:var(--bg);border-top:1px solid var(--l
 .foot .foot-layout{grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:32px;}
 .foot .logo{color:var(--ink);}
 .foot .foot-brand{font-size:25px;margin-bottom:28px;}
-.foot .logo-mark{width:32px;height:32px;font-size:24px;background:var(--brand);color:#fff;}
+.foot .logo-mark{width:32px;height:32px;}
 .foot .foot-nav{gap:12px 26px;}
 .foot .foot-nav a{color:var(--ink);font-size:13px;}
 .foot .disclaimer{max-width:940px;margin:26px 0 0;padding-top:24px;border-top:1px solid var(--line-strong);color:var(--ink-soft);font-size:12px;line-height:1.95;}

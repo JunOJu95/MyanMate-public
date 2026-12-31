@@ -1,5 +1,5 @@
 /* =========================================================================
-   MyanMate · rounded line icons (24×24, currentColor)
+   Roadie · rounded line icons (24×24, currentColor)
    Ported verbatim from the delivered design `app.js` (window.ICONS).
    Rendered build-time by <Icon /> — no client-side painting needed.
    ========================================================================= */

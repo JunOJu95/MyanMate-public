@@ -4,6 +4,7 @@
  * self-canonical. When per-language URLs (/ko, /my) are added later, emit
  * <link rel="alternate" hreflang="..."> for each locale here (structure ready).
  */
+import { BRAND_NAME } from '../config/brand';
 import JsonLd from './JsonLd.astro';
 import { defaultLang, t } from '../i18n/ui';
 
@@ -37,7 +38,7 @@ const site = Astro.site;
 const path = canonicalPath ?? Astro.url.pathname;
 const canonical = site ? new URL(path, site).href : path;
 const ogImage = site ? new URL(image, site).href : image;
-const fullTitle = title ? `${title} · MyanMate` : `MyanMate · ${t('footer.tagline', defaultLang)}`;
+const fullTitle = title ? `${title} · ${BRAND_NAME}` : `${BRAND_NAME} · ${t('footer.tagline', defaultLang)}`;
 const siteRoot = site ? new URL('/', site).href : 'https://www.myanmate.com/';
 const organizationId = site ? new URL('/#organization', site).href : 'https://www.myanmate.com/#organization';
 const websiteId = site ? new URL('/#website', site).href : 'https://www.myanmate.com/#website';
@@ -47,9 +48,9 @@ const siteStructuredData = {
     {
       '@type': 'Organization',
       '@id': organizationId,
-      name: 'MyanMate',
+      name: BRAND_NAME,
       url: siteRoot,
-      logo: site ? new URL('/og-default.jpg', site).href : '/og-default.jpg',
+      logo: site ? new URL('/roadie.svg', site).href : '/roadie.svg',
       image: site ? new URL('/og-default.jpg', site).href : '/og-default.jpg',
       description: DEFAULT_DESC,
       sameAs: [
@@ -63,7 +64,7 @@ const siteStructuredData = {
     {
       '@type': 'WebSite',
       '@id': websiteId,
-      name: 'MyanMate',
+      name: BRAND_NAME,
       url: siteRoot,
       inLanguage: defaultLang,
       publisher: { '@id': organizationId },
@@ -77,7 +78,7 @@ const siteStructuredData = {
 <link rel="canonical" href={canonical} />
 
 <meta property="og:type" content={ogType} />
-<meta property="og:site_name" content="MyanMate" />
+<meta property="og:site_name" content={BRAND_NAME} />
 <meta property="og:title" content={fullTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />

@@ -1,5 +1,5 @@
 /* =========================================================================
-   MyanMate · client language runtime
+   Roadie · client language runtime
    - Instant EN/MM/KO toggle (no reload), persisted after the first visit.
    - Extends the delivered app.js behavior: swaps textContent for [data-i18n]
      AND placeholder/aria-label/value for [data-i18n-ph|aria|value]

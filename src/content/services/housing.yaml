@@ -127,9 +127,9 @@ sections:
           ko: 계약서·납부 기록 보관
           my: စာချုပ်နှင့် ပေးချေမှတ်တမ်းကို သိမ်းပါ
         body:
-          en: Read the completed contract and any property explanation documents yourself, and keep copies with transfer receipts and records of the property’s visible condition. MyanMate does not interpret records, negotiate conditions, or prepare a rental contract.
-          ko: 작성이 끝난 계약서와 확인설명서를 본인이 읽고, 이체 영수증과 집의 눈에 보이는 상태 기록을 함께 보관하세요. MyanMate는 권리관계를 해석하거나 조건을 협상하고 임대차계약서를 작성하지 않습니다.
-          my: ပြည့်စုံသောစာချုပ်နှင့် အိမ်အချက်အလက်ရှင်းလင်းစာကို မိမိဖတ်ပြီး ငွေလွှဲပြေစာနှင့် အိမ်၏မြင်နိုင်သောအခြေအနေမှတ်တမ်းကို အတူသိမ်းပါ။ MyanMate သည် ပိုင်ဆိုင်မှုမှတ်တမ်းကို အဓိပ္ပာယ်ဖွင့်ခြင်း၊ အခြေအနေညှိနှိုင်းခြင်း သို့မဟုတ် အိမ်ငှားစာချုပ်ပြင်ဆင်ခြင်း မပြုပါ။
+          en: Read the completed contract and any property explanation documents yourself, and keep copies with transfer receipts and records of the property’s visible condition. Roadie does not interpret records, negotiate conditions, or prepare a rental contract.
+          ko: 작성이 끝난 계약서와 확인설명서를 본인이 읽고, 이체 영수증과 집의 눈에 보이는 상태 기록을 함께 보관하세요. Roadie는 권리관계를 해석하거나 조건을 협상하고 임대차계약서를 작성하지 않습니다.
+          my: ပြည့်စုံသောစာချုပ်နှင့် အိမ်အချက်အလက်ရှင်းလင်းစာကို မိမိဖတ်ပြီး ငွေလွှဲပြေစာနှင့် အိမ်၏မြင်နိုင်သောအခြေအနေမှတ်တမ်းကို အတူသိမ်းပါ။ Roadie သည် ပိုင်ဆိုင်မှုမှတ်တမ်းကို အဓိပ္ပာယ်ဖွင့်ခြင်း၊ အခြေအနေညှိနှိုင်းခြင်း သို့မဟုတ် အိမ်ငှားစာချုပ်ပြင်ဆင်ခြင်း မပြုပါ။
         href: ""
       - icon: external
         title:

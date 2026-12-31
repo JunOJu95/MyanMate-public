@@ -2,7 +2,7 @@ import { track as trackVercel } from '@vercel/analytics';
 import { defaultLang } from '../i18n/ui';
 
 /* =========================================================================
-   MyanMate · lightweight funnel tracking
+   Roadie · lightweight funnel tracking
    Captures the TikTok → web → guide → service → request funnel (기획서 §12).
    Sends [data-event] interactions to Vercel Analytics and mirrors them to an
    optional Plausible / GA installation when one is present.

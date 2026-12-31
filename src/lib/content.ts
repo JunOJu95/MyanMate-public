@@ -1,7 +1,8 @@
 /* =========================================================================
-   MyanMate · content access (Keystatic reader)
+   Roadie · content access (Keystatic reader)
    Reads CMS content at build time (static site). Pages call these helpers.
    ========================================================================= */
+import { BRAND_NAME } from '../config/brand';
 import { createReader } from '@keystatic/core/reader';
 import keystaticConfig from '../../keystatic.config';
 import type { Lang } from '../i18n/ui';
@@ -478,7 +479,7 @@ function toPost(slug: string, e: any): Post {
     category,
     headline: str(e?.headline),
     excerpt: str(e?.excerpt),
-    author: str(e?.author, 'MyanMate'),
+    author: str(e?.author, BRAND_NAME),
     publishedDate: e?.publishedDate ?? null,
     lastReviewed: e?.lastReviewed ?? null,
     cover: typeof e?.cover === 'string' ? e.cover : null,

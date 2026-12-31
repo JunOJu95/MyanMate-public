@@ -1,4 +1,5 @@
 ---
+import { BRAND_NAME } from '../../config/brand';
 import RelatedRoadieService from '../../components/RelatedRoadieService.astro';
 import Base from '../../layouts/Base.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
@@ -78,7 +79,7 @@ const articleStructuredData = {
   dateModified: reviewed || date || undefined,
   author: {
     '@type': 'Organization',
-    name: meta.author || 'MyanMate',
+    name: meta.author || BRAND_NAME,
     '@id': organizationId,
   },
   publisher: { '@id': organizationId },
@@ -135,7 +136,7 @@ const faqStructuredData = faqItems.length > 0
   publishedTime={date || undefined}
   modifiedTime={reviewed || date || undefined}
   articleSection={t(categoryKey, 'en')}
-  articleAuthor={meta.author || 'MyanMate'}
+  articleAuthor={meta.author || BRAND_NAME}
 >
   <JsonLd slot="head" data={articleStructuredData} />
   <JsonLd slot="head" data={breadcrumbStructuredData} />
@@ -180,7 +181,7 @@ const faqStructuredData = faqItems.length > 0
         </figure>
       )}
 
-      <div class="post-prose blog-authored" lang={meta.lang} set:html={bodyHtml}></div>
+      <div class="post-prose blog-authored" lang={meta.lang} style={{ "--publisher": JSON.stringify(BRAND_NAME) }} set:html={bodyHtml}></div>
 
       <div class="blog-disclaimer">
         <span class="blog-disclaimer-icon" aria-hidden="true"><Icon name="shield" size={30} /></span>

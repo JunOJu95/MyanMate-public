@@ -187,9 +187,9 @@ sections:
       ko: 공식 정보와 안전 확인
       my: တရားဝင်အချက်အလက်နှင့် လုံခြုံမှုကို စစ်ဆေးပါ
     intro:
-      en: Search public information and apply yourself. MyanMate explains how to check information; it does not match employers with job seekers or handle an application.
-      ko: 공개 정보를 직접 찾고 본인이 지원하세요. MyanMate는 확인 방법만 안내하며 사업장과 구직자를 연결하거나 지원을 처리하지 않습니다.
-      my: အများပြည်သူသုံးအချက်အလက်ကို ကိုယ်တိုင်ရှာပြီး လျှောက်ပါ။ MyanMate သည် စစ်ဆေးနည်းကိုသာ လမ်းညွှန်ပြီး အလုပ်ရှင်နှင့် အလုပ်ရှာသူကို ချိတ်ဆက်ခြင်း သို့မဟုတ် လျှောက်ထားမှုကို ကိုင်တွယ်ခြင်းမပြုပါ။
+      en: Search public information and apply yourself. Roadie explains how to check information; it does not match employers with job seekers or handle an application.
+      ko: 공개 정보를 직접 찾고 본인이 지원하세요. Roadie는 확인 방법만 안내하며 사업장과 구직자를 연결하거나 지원을 처리하지 않습니다.
+      my: အများပြည်သူသုံးအချက်အလက်ကို ကိုယ်တိုင်ရှာပြီး လျှောက်ပါ။ Roadie သည် စစ်ဆေးနည်းကိုသာ လမ်းညွှန်ပြီး အလုပ်ရှင်နှင့် အလုပ်ရှာသူကို ချိတ်ဆက်ခြင်း သို့မဟုတ် လျှောက်ထားမှုကို ကိုင်တွယ်ခြင်းမပြုပါ။
     items:
       - icon: external
         title:

@@ -311,11 +311,11 @@ sections:
             my: ရက်များမရှင်းလင်းခြင်း သို့မဟုတ် နောက်ကျပါက တရားဝင်အဖွဲ့အစည်းထံ စစ်ဆေးပြီးပါပြီ။
         doneWhen:
           en: >-
-            You know which official instruction applies to your dates and have not relied on MyanMate to calculate a personal deadline.
+            You know which official instruction applies to your dates and have not relied on Roadie to calculate a personal deadline.
           ko: >-
-            내 날짜에 적용되는 기준을 공식 확인처에서 확인했고, MyanMate의 설명만으로 개인 기한을 계산하지 않았습니다.
+            내 날짜에 적용되는 기준을 공식 확인처에서 확인했고, Roadie의 설명만으로 개인 기한을 계산하지 않았습니다.
           my: >-
-            မိမိရက်များနှင့်သက်ဆိုင်သော စံကို တရားဝင်နေရာတွင် အတည်ပြုပြီး MyanMate ရှင်းလင်းချက်တစ်ခုတည်းဖြင့် ကိုယ်ပိုင်နောက်ဆုံးရက် မတွက်ထားပါ။
+            မိမိရက်များနှင့်သက်ဆိုင်သော စံကို တရားဝင်နေရာတွင် အတည်ပြုပြီး Roadie ရှင်းလင်းချက်တစ်ခုတည်းဖြင့် ကိုယ်ပိုင်နောက်ဆုံးရက် မတွက်ထားပါ။
         details:
           title:
             en: Why do 15 days and 45 days appear together?
@@ -477,11 +477,11 @@ sections:
             my: လက်ခံအချက်အလက်နှင့် နောက်ဆုံးရလဒ်ကို လုံခြုံသောနေရာတွင် သိမ်းထားပြီးပါပြီ။
         doneWhen:
           en: >-
-            HiKorea shows a completed result or the responsible office has confirmed completion, and you have kept that result. A checked box on MyanMate is not the completion record.
+            HiKorea shows a completed result or the responsible office has confirmed completion, and you have kept that result. A checked box on Roadie is not the completion record.
           ko: >-
-            하이코리아에서 처리 완료를 확인했거나 담당 기관이 완료를 확인했고, 그 결과를 보관했습니다. MyanMate의 체크 표시는 완료 기록이 아닙니다.
+            하이코리아에서 처리 완료를 확인했거나 담당 기관이 완료를 확인했고, 그 결과를 보관했습니다. Roadie의 체크 표시는 완료 기록이 아닙니다.
           my: >-
-            HiKorea တွင် ပြီးစီးကြောင်းပြသခြင်း သို့မဟုတ် တာဝန်ရှိရုံးက အတည်ပြုပြီး ထိုရလဒ်ကို သိမ်းထားပါသည်။ MyanMate ရှိ အမှန်ခြစ်သည် ပြီးစီးမှတ်တမ်း မဟုတ်ပါ။
+            HiKorea တွင် ပြီးစီးကြောင်းပြသခြင်း သို့မဟုတ် တာဝန်ရှိရုံးက အတည်ပြုပြီး ထိုရလဒ်ကို သိမ်းထားပါသည်။ Roadie ရှိ အမှန်ခြစ်သည် ပြီးစီးမှတ်တမ်း မဟုတ်ပါ။
         messageTemplate:
           en: >-
             Hello. I completed the passport-information change e-application, but I cannot confirm the final result. My status of stay is [status code], the submission date is [date], and the screen currently says [status or message]. Please tell me what the status means, whether I need to provide anything else, and how I can confirm completion. I will provide sensitive identifiers only through the official channel you instruct.
@@ -1135,11 +1135,11 @@ sections:
       my: ဤလမ်းညွှန်အတွက် စစ်ဆေးထားသော တရားဝင်ရင်းမြစ်များ
     intro:
       en: >-
-        Open the source closest to your task and recheck it immediately before acting. The review date above is when MyanMate last checked these pages, not a promise that a policy or screen has stayed unchanged.
+        Open the source closest to your task and recheck it immediately before acting. The review date above is when Roadie last checked these pages, not a promise that a policy or screen has stayed unchanged.
       ko: >-
-        내 업무와 가장 가까운 출처를 열고 실제 진행 직전에 다시 확인하세요. 상단의 검토일은 MyanMate가 마지막으로 출처를 확인한 날짜이며 정책과 화면이 그대로 유지된다는 보장은 아닙니다.
+        내 업무와 가장 가까운 출처를 열고 실제 진행 직전에 다시 확인하세요. 상단의 검토일은 Roadie가 마지막으로 출처를 확인한 날짜이며 정책과 화면이 그대로 유지된다는 보장은 아닙니다.
       my: >-
-        မိမိလုပ်ငန်းနှင့် အနီးစပ်ဆုံးရင်းမြစ်ကို ဖွင့်ပြီး မလုပ်ဆောင်မီ ချက်ချင်းပြန်စစ်ပါ။ အပေါ်ရှိစစ်ဆေးရက်သည် MyanMate က နောက်ဆုံးစစ်ထားသည့်ရက်ဖြစ်ပြီး မူဝါဒ သို့မဟုတ် မျက်နှာပြင် မပြောင်းကြောင်း အာမခံချက်မဟုတ်ပါ။
+        မိမိလုပ်ငန်းနှင့် အနီးစပ်ဆုံးရင်းမြစ်ကို ဖွင့်ပြီး မလုပ်ဆောင်မီ ချက်ချင်းပြန်စစ်ပါ။ အပေါ်ရှိစစ်ဆေးရက်သည် Roadie က နောက်ဆုံးစစ်ထားသည့်ရက်ဖြစ်ပြီး မူဝါဒ သို့မဟုတ် မျက်နှာပြင် မပြောင်းကြောင်း အာမခံချက်မဟုတ်ပါ။
     items:
       - icon: shield
         audience: official

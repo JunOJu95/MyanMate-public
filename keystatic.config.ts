@@ -1,9 +1,10 @@
+import { BRAND_NAME } from './src/config/brand';
 import { roadieCategories } from './src/data/roadie-categories';
 import { config, fields, collection, singleton } from '@keystatic/core';
 import { myanmarCopyNavigation, myanmarCopySingletons } from './src/i18n/keystatic-copy';
 
 /* =========================================================================
-   MyanMate · Keystatic CMS (Git-based, no DB)
+   Roadie · Keystatic CMS (Git-based, no DB)
    Non-developers edit guides & reviews here at /keystatic, with separate
    EN / KO / MY fields. Content is saved as YAML in the repo (version-controlled).
 
@@ -158,7 +159,7 @@ const informationSchema = () => ({
             {
               label: 'Step-by-step actions (optional) / 진행 순서 (선택)',
               description:
-                'Describe actions readers complete themselves. Do not instruct MyanMate to write, submit, reserve, negotiate, or pay for them.',
+                'Describe actions readers complete themselves. Do not instruct Roadie to write, submit, reserve, negotiate, or pay for them.',
               validation: { length: { max: 10 } },
             }
           ),
@@ -315,7 +316,7 @@ export default config({
         branchPrefix: 'keystatic/',
       },
   ui: {
-    brand: { name: 'MyanMate' },
+    brand: { name: BRAND_NAME },
     navigation: {
       '미얀마어 문구 검수': myanmarCopyNavigation,
       '블로그 · 후기 · 정보 콘텐츠': ['news', 'posts', 'reviews', 'guides', 'guideInformation'],
@@ -362,7 +363,7 @@ export default config({
           url: fields.url({ label: 'Official URL', validation: { isRequired: true } }),
         }), { label: 'Supporting sources', itemLabel: item => item.fields.label.value }),
         guide: fields.text({
-          label: 'Related MyanMate guide path (optional)',
+          label: 'Related Roadie guide path (optional)',
           validation: { pattern: { regex: /^\/guides\/[a-z0-9-]+$/, message: 'Use a guide path such as /guides/visa.' } },
         }),
         draft: fields.checkbox({ label: 'Draft (hide from the news section)', defaultValue: true }),
@@ -471,7 +472,7 @@ export default config({
         }),
         author: fields.text({
           label: 'Author',
-          defaultValue: 'MyanMate',
+          defaultValue: BRAND_NAME,
           validation: { isRequired: true },
         }),
         publishedDate: fields.date({ label: 'Published date', validation: { isRequired: true } }),

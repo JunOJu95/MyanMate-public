@@ -1,7 +1,7 @@
 {
   "translations": {
     "services.coming.kicker": {
-      "value": "MyanMate Services",
+      "value": "Roadie Services",
       "reviewed": false
     },
     "services.coming.title": {
@@ -9,7 +9,7 @@
       "reviewed": false
     },
     "services.coming.description": {
-      "value": "လက်ရှိတွင် MyanMate သည် အချက်အလက်များကို ဦးစားပေးတင်ဆက်နေပါသည်။ ဝန်ဆောင်မှုများကို အသေးစိတ်ပြင်ဆင်ပြီး မကြာမီ ဖွင့်လှစ်ပါမည်။",
+      "value": "လက်ရှိတွင် Roadie သည် အချက်အလက်များကို ဦးစားပေးတင်ဆက်နေပါသည်။ ဝန်ဆောင်မှုများကို အသေးစိတ်ပြင်ဆင်ပြီး မကြာမီ ဖွင့်လှစ်ပါမည်။",
       "reviewed": false
     },
     "services.coming.guides": {
@@ -21,7 +21,7 @@
       "reviewed": false
     },
     "svcDetail.scope.title": {
-      "value": "MyanMate လမ်းညွှန်မှုအတိုင်းအတာ",
+      "value": "Roadie လမ်းညွှန်မှုအတိုင်းအတာ",
       "reviewed": false
     },
     "svcDetail.section.recommendedFor": {
@@ -29,7 +29,7 @@
       "reviewed": false
     },
     "svcDetail.section.included": {
-      "value": "MyanMate က ဘာကူညီပေးမလဲ",
+      "value": "Roadie က ဘာကူညီပေးမလဲ",
       "reviewed": false
     },
     "svcDetail.section.process": {

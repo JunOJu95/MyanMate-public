@@ -267,9 +267,9 @@ sections:
           ko: 공식 노동 상담 이용
           my: တရားဝင်အလုပ်သမားအကူအညီကို မေးပါ
         body:
-          en: If the explanation is missing or unpaid wages are suspected, contact MOEL 1350 or the Labor Portal with your organized records. MyanMate does not decide whether a violation occurred.
-          ko: 설명을 받지 못했거나 임금체불이 의심되면 정리한 기록을 가지고 고용노동부 1350 또는 노동포털에 문의하세요. MyanMate는 위법 여부를 판단하지 않습니다.
-          my: ရှင်းပြချက်မရခြင်း သို့မဟုတ် လစာမပေးမှုသံသယရှိပါက စုစည်းထားသောမှတ်တမ်းများဖြင့် အလုပ်သမားဝန်ကြီးဌာန 1350 သို့မဟုတ် Labor Portal ကို ဆက်သွယ်ပါ။ MyanMate သည် ဥပဒေချိုးဖောက်မှုရှိမရှိကို ဆုံးဖြတ်မပေးပါ။
+          en: If the explanation is missing or unpaid wages are suspected, contact MOEL 1350 or the Labor Portal with your organized records. Roadie does not decide whether a violation occurred.
+          ko: 설명을 받지 못했거나 임금체불이 의심되면 정리한 기록을 가지고 고용노동부 1350 또는 노동포털에 문의하세요. Roadie는 위법 여부를 판단하지 않습니다.
+          my: ရှင်းပြချက်မရခြင်း သို့မဟုတ် လစာမပေးမှုသံသယရှိပါက စုစည်းထားသောမှတ်တမ်းများဖြင့် အလုပ်သမားဝန်ကြီးဌာန 1350 သို့မဟုတ် Labor Portal ကို ဆက်သွယ်ပါ။ Roadie သည် ဥပဒေချိုးဖောက်မှုရှိမရှိကို ဆုံးဖြတ်မပေးပါ။
         href: ""
   - icon: external
     title:
