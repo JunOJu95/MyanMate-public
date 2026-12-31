@@ -2,63 +2,203 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import T from '../../components/T.astro';
-import ServiceCard from '../../components/ServiceCard.astro';
-import SocialDmPanel from '../../components/SocialDmPanel.astro';
-import { availableServices } from '../../data/services';
-import { getServiceOffers } from '../../lib/content';
-import { defaultLang, t } from '../../i18n/ui';
+import LocalizedText from '../../components/LocalizedText.astro';
+import { t, defaultLang } from '../../i18n/ui';
+import menu from '../../content/roadie-menu.json';
+import { roadieCategories } from '../../data/roadie-categories';
 
-const showServices = false;
-const serviceOffers = showServices ? await getServiceOffers() : null;
+const contact = 'https://t.me/roadiekorea';
+const prefix = 'services.menu.';
+const classLinks: Partial<Record<string, string>> = {
+  topik1_class: '/courses/topik',
+  topik2_class: '/courses/topik2',
+  kiip_class: '/courses/kiip',
+  korean: '/courses',
+};
+const services = menu.items.map((item, index) => ({ ...item, value: String(index) }));
+const groups = roadieCategories.filter(category => services.some(item => item.category === category.id));
+const initialTitle = (item: typeof services[number]) => item.title[defaultLang] || item.title.en;
+const quoteUrl = (title: string) => contact + '?text=' + encodeURIComponent(title + '\n' + t(prefix + 'quote'));
 ---
-
-<Base
-  title={showServices ? t('home.services.title', defaultLang) : t('services.coming.title', defaultLang)}
-  active="services"
-  description={showServices ? undefined : t('services.coming.description', defaultLang)}
-  canonicalPath="/services"
->
-  <div class="wrap">
-    {showServices ? (
-      <>
-        <section class="sec page-hero services-hero" data-reveal="page-hero">
-          <h1 class="lead-title"><T k="home.services.title" /></h1>
-          <!-- compliance up front: what we do / don't -->
-          <T k="svcDetail.dont.body" tag="p" class="t-body" />
-        </section>
-        <section class="sec page-content" data-reveal="section">
-          <div class="grid-services services-page-grid" data-reveal="stagger" data-stagger>
-            {availableServices.map((service) => <ServiceCard service={service} offer={serviceOffers![service.id]} />)}
-          </div>
-        </section>
-        <section class="sec visa-hub-dm" data-reveal="cta">
-          <SocialDmPanel context="general" source="services-hub" id="dm" compact />
-        </section>
-      </>
-    ) : (
-      <section class="sec services-coming-soon" data-reveal="page-hero" aria-labelledby="services-coming-soon-title">
-        <div class="services-coming-soon-card">
-          <T k="services.coming.kicker" tag="span" class="services-coming-soon-kicker" />
-          <h1
-            id="services-coming-soon-title"
-            class="services-coming-soon-title"
-            data-i18n="services.coming.title"
-          >
-            {t('services.coming.title', defaultLang)}
-          </h1>
-          <T k="services.coming.description" tag="p" class="services-coming-soon-copy" />
-          <div class="services-coming-soon-actions">
-            <a class="btn pri services-coming-soon-primary" href="/guides" data-event="services_coming_soon_guides">
-              <Icon name="list" size={17} />
-              <T k="services.coming.guides" />
-            </a>
-            <a class="services-coming-soon-contact" href="/contact#dm" data-event="services_coming_soon_contact">
-              <T k="services.coming.contact" />
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
+<Base title={t(prefix + 'title')} description={t(prefix + 'intro')} active="services" canonicalPath="/services">
+  <div class="directory">
+    <header class="intro">
+      <T k={prefix + 'title'} tag="h1" />
+      <T k={prefix + 'intro'} tag="p" />
+    </header>
+    <div class="layout">
+      <div>
+        <nav class="filters" aria-label={t('nav.services')} data-i18n-aria="nav.services" hidden>
+          {['all', ...groups.map(group => group.id)].map(id => (
+            <button type="button" data-filter={id} aria-pressed={id === 'all'}><T k={prefix + id} /></button>
+          ))}
+        </nav>
+        <div class="cards">
+          {services.map(item => (
+            <article id={item.id} data-group={item.category}>
+              <div class="card-meta">
+                <Icon name={roadieCategories.find(category => category.id === item.category)!.icon} size={22} />
+                {item.badge && item.badge !== 'none' && <span class="badge"><T k={prefix + item.badge} /></span>}
+              </div>
+              <LocalizedText tag="h2" value={item.title} />
+              <LocalizedText tag="p" value={item.description} />
+              {classLinks[item.id] && (
+                <a class="class-link" href={classLinks[item.id]}>
+                  <T k={item.id === 'korean' ? 'learn.browse' : 'course.viewDetails'} />
+                </a>
+              )}
+              <div class="card-footer">
+                <T k={prefix + 'price'} tag="span" />
+                <a class="ask" data-service={item.value} href={quoteUrl(initialTitle(item))}>
+                  <T k={prefix + 'inquire'} /><span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          ))}
         </div>
-      </section>
-    )}
+      </div>
+      <aside id="inquiry" aria-labelledby="inquiry-heading">
+        <div class="inquiry-title"><Icon name="chat" /><T tag="h2" id="inquiry-heading" k={prefix + 'form'} /></div>
+        {services.length > 0 && <div data-composer hidden>
+          <T k={prefix + 'how'} tag="p" />
+          <label><T k={prefix + 'service'} />
+            <select id="choice">
+              {services.map(item => <option value={item.value} data-titles={JSON.stringify(item.title)}>{initialTitle(item)}</option>)}
+            </select>
+          </label>
+          <label><T k={prefix + 'name'} /><input id="sender" autocomplete="given-name" maxlength="80" /></label>
+          <label><T k={prefix + 'when'} /><input id="timeline" maxlength="90" /></label>
+          <label><T k={prefix + 'message'} /><textarea id="question" rows="3" maxlength="900" aria-describedby="privacy-hint"></textarea></label>
+          <T tag="p" class="hint" id="privacy-hint" k="request.field.memo.note" />
+        </div>}
+        <a class="send" id="telegram" href={contact} target="_blank" rel="noopener noreferrer">
+          <Icon name="send" size={18} /><T k={prefix + 'send'} />
+        </a>
+        {services.length > 0 && <div data-copy-tools hidden>
+          <button class="copy" id="copy-message" type="button"><T k={prefix + 'copy'} /></button>
+          <span role="status" id="feedback"></span>
+          <textarea id="manual-copy" aria-label={t(prefix + 'copy')} data-i18n-aria={prefix + 'copy'} readonly hidden></textarea>
+        </div>}
+        <div class="booking-steps">
+          <T k={prefix + 'steps'} tag="h3" />
+          <ol>{['pick', 'ask', 'confirm'].map(step => <li><T k={prefix + step} /></li>)}</ol>
+        </div>
+      </aside>
+    </div>
   </div>
 </Base>
+<script>
+  import { t, isLang, defaultLang } from '../../i18n/ui';
+  const select = document.querySelector<HTMLSelectElement>('#choice');
+  if (select) {
+    const composer = document.querySelector<HTMLElement>('[data-composer]')!;
+    const send = document.querySelector<HTMLAnchorElement>('#telegram')!;
+    const recipient = send.href;
+    const feedback = document.querySelector<HTMLElement>('#feedback')!;
+    const manual = document.querySelector<HTMLTextAreaElement>('#manual-copy')!;
+    const name = document.querySelector<HTMLInputElement>('#sender')!;
+    const when = document.querySelector<HTMLInputElement>('#timeline')!;
+    const question = document.querySelector<HTMLTextAreaElement>('#question')!;
+    function language() {
+      const code = document.documentElement.lang;
+      return isLang(code) ? code : defaultLang;
+    }
+    function draft() {
+      return [select!.selectedOptions[0].text, name.value.trim(), when.value.trim(), question.value.trim() || t('services.menu.quote', language())].filter(Boolean).join('\n');
+    }
+    function refresh() {
+      const url = new URL(recipient);
+      url.searchParams.set('text', draft());
+      send.href = url.href;
+      feedback.textContent = '';
+      manual.hidden = true;
+    }
+    function translateChoices() {
+      for (const option of select!.options) {
+        const titles = JSON.parse(option.dataset.titles!);
+        option.text = titles[language()] || titles.en;
+      }
+      refresh();
+    }
+    translateChoices();
+    document.addEventListener('mm:langchange', translateChoices);
+    composer.addEventListener('input', refresh);
+    select.addEventListener('change', refresh);
+    composer.hidden = false;
+    document.querySelector<HTMLElement>('.filters')!.hidden = false;
+    document.querySelector<HTMLElement>('[data-copy-tools]')!.hidden = false;
+    document.querySelectorAll<HTMLButtonElement>('[data-filter]').forEach(filter => {
+      filter.addEventListener('click', () => {
+        document.querySelectorAll<HTMLElement>('[data-group]').forEach(group => {
+          group.hidden = filter.dataset.filter !== 'all' && group.dataset.group !== filter.dataset.filter;
+        });
+        document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button === filter)));
+      });
+    });
+    document.querySelectorAll<HTMLAnchorElement>('[data-service]').forEach(link => {
+      link.href = '#inquiry';
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        select.value = link.dataset.service!;
+        refresh();
+        select.focus({ preventScroll: true });
+        document.getElementById('inquiry')!.scrollIntoView({ block: 'start', behavior: 'instant' });
+      });
+    });
+    document.getElementById('copy-message')!.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(draft());
+        feedback.textContent = t('services.menu.copied', language());
+      } catch {
+        feedback.textContent = t('services.menu.manual', language());
+        manual.value = draft();
+        manual.hidden = false;
+        manual.focus();
+        manual.select();
+      }
+    });
+  }
+</script>
+<style>
+  .directory {max-width:1216px; margin:auto; padding:clamp(28px,5vw,72px) clamp(16px,4vw,52px) 76px; color:#302a27}
+  .intro {padding:0 0 clamp(24px,4vw,40px); border-bottom:1px solid #d3c5b9; margin-bottom:28px}
+  .intro :global(h1) {font-size:clamp(2.2rem,4.7vw,4.3rem); line-height:1.18; letter-spacing:-.045em; margin:0 0 12px; text-wrap:balance}
+  .intro :global(p) {max-width:66ch; font-size:1.08rem; color:#62534b; margin:0}
+  .layout {display:grid; grid-template-columns:minmax(0,1fr) minmax(265px,32%); align-items:start; gap:clamp(20px,3vw,40px)}
+  .directory [hidden] {display:none!important}
+  .filters {display:flex; flex-wrap:wrap; gap:6px}
+  .filters button,.copy {cursor:pointer; font:inherit; font-size:.84rem; font-weight:650}
+  .filters button {padding:8px 12px; border-radius:100px; color:#53453d; border:1px solid #cbbdb1; background:transparent; min-height:40px}
+  .filters button[aria-pressed=true] {background:#6e3827; color:white; border-color:#6e3827}
+  .inquiry-title,.card-meta {display:flex; align-items:center; gap:12px; color:#883e25}
+  .inquiry-title :global(h2) {font-size:1.3rem; margin:0; color:#332821}
+  .cards {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-auto-rows:1fr; gap:12px; margin:20px 0 30px}
+  article {display:flex; flex-direction:column; min-width:0; padding:18px; border-radius:12px; border:1px solid #decec1; background:#fffcf8; overflow-wrap:anywhere}
+  .card-meta {justify-content:space-between; min-height:32px; margin-bottom:12px}
+  .badge {padding:2px 9px; border-radius:12px; background:#fae9c9; color:#724715; font-size:.76rem; font-weight:650}
+  article[id] {scroll-margin-top:90px}
+  article:target {outline:2px solid #ad5634; outline-offset:2px}
+  article :global(h2) {margin:0; font-size:1.1rem; line-height:1.45}
+  article :global(p) {margin:8px 0 16px; font-size:.92rem; color:#63554c}
+  .class-link {align-self:flex-start; margin-bottom:12px; color:#874020; font-size:.9rem; font-weight:650; text-decoration:underline; text-underline-offset:.2em}
+  .card-footer {display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 10px; margin-top:auto; padding-top:9px; border-top:1px solid #e6dbd2; color:#67564b; font-size:.8rem}
+  .ask {display:inline-flex; align-items:center; gap:6px; color:#874020; font-weight:700; font-size:.88rem; min-height:44px}
+  .ask:hover,.copy:hover {text-decoration:underline}
+  aside {scroll-margin:90px; padding:clamp(18px,2.2vw,28px); background:#fff; border:1px solid #d7c5b5; border-top:4px solid #ad5634; border-radius:14px}
+  .booking-steps {margin-top:18px; border-top:1px solid #e7dcd3; padding-top:16px}
+  .booking-steps :global(h3) {margin:0; font-size:1rem}
+  .booking-steps ol {padding-inline-start:1.3rem; margin:8px 0 0; font-size:.86rem; color:#63554c; list-style:decimal}
+  .booking-steps li + li {margin-top:6px}
+  aside :global(p) {font-size:.9rem; margin:12px 0; color:#63554c}
+  label {display:block; margin:14px 0 0; font-size:.88rem; font-weight:650}
+  input,textarea,select {display:block; margin:5px 0 0; width:100%; min-width:0; padding:10px; border:1px solid #c6b9ad; border-radius:7px; font:inherit; font-weight:400; color:#352b26; background:#fffcf9}
+  textarea {resize:vertical}
+  aside :global(.hint) {font-size:.79rem; line-height:1.5}
+  .send {display:flex; align-items:center; justify-content:center; gap:9px; padding:12px; margin-top:17px; border-radius:8px; background:#944424; color:white; font-weight:700}
+  .send:hover {background:#74341b}
+  .copy {display:block; margin:6px auto 0; padding:8px; background:none; border:0; color:#873d22}
+  #feedback {display:block; text-align:center; font-size:.85rem}
+  :global(.lang-my) .directory :global(h1), :global(.lang-my) .directory :global(h2), :global(.lang-my) .directory :global(h3) {line-height:1.65; letter-spacing:normal}
+  @media(max-width:850px) {.layout {grid-template-columns:1fr} aside {max-width:600px;width:100%;margin:auto} input,textarea,select {font-size:16px}}
+  @media(max-width:540px) {.cards {grid-template-columns:1fr}.intro {margin-bottom:16px}}
+</style>

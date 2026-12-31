@@ -18,10 +18,10 @@ const number = String(courseIds.indexOf(course) + 1).padStart(2, '0');
 const otherCourses = courseIds.filter((item) => item !== course);
 const topics = course === 'kiip' ? [1] : [1, 2, 3];
 ---
-<Base title={t(`learn.${course}`)} description={t(`course.${course}.intro`)} active="home" canonicalPath={`/courses/${course}`}>
+<Base title={t(`learn.${course}`)} description={t(`course.${course}.intro`)} active="courses" canonicalPath={`/courses/${course}`}>
   {course === 'speaking' ? <SpeakingDetail /> : <div class="learning course-detail"><section class="course-opening"><div class="wrap">
     <nav class="course-breadcrumb" aria-label={t('course.breadcrumb')} data-i18n-aria="course.breadcrumb">
-      <a href="/#courses"><T k="course.allCourses" /></a>
+      <a href="/courses#courses"><T k="course.allCourses" /></a>
       <span aria-hidden="true">/</span>
       <T k={`learn.${course}`} />
     </nav>

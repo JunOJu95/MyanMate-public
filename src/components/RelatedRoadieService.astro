@@ -1,0 +1,17 @@
+---
+import menu from '../content/roadie-menu.json';
+import T from './T.astro';
+import LocalizedText from './LocalizedText.astro';
+
+interface Props { id?: string }
+const service = menu.items.find(item => item.id === Astro.props.id);
+---
+{service && <aside class="related-help">
+  <T k="infoHub.relatedHelp" tag="p" />
+  <a href={'/services#' + service.id}><LocalizedText value={service.title}/><span aria-hidden="true"> →</span></a>
+</aside>}
+<style>
+  .related-help {margin:24px 0;padding:18px 20px;background:#fbf3e9;border-inline-start:3px solid #ad5836;border-radius:4px}
+  .related-help :global(p){margin:0 0 5px;font-size:.95rem;color:#5e5046}
+  .related-help a {font-weight:700;color:#884122;text-decoration:underline;text-underline-offset:.2em}
+</style>

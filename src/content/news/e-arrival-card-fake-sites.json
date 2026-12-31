@@ -1,0 +1,78 @@
+{
+  "title": "Korea e-Arrival Card website warning",
+  "status": "notice",
+  "announced": "2026-03-09",
+  "draft": false,
+  "headline": {
+    "en": "Korea Immigration warns about fake e-Arrival Card websites",
+    "ko": "출입국·외국인정책본부, 전자입국신고서 사칭 사이트 주의 당부",
+    "my": "ကိုရီးယား e-Arrival Card ဝက်ဘ်ဆိုက်အတုတွေကို သတိထားဖို့ လူဝင်မှုကြီးကြပ်ရေးဌာန သတိပေး"
+  },
+  "summary": {
+    "en": "Korea Immigration Service has identified websites imitating its electronic arrival form. The official service does not ask for payment information.",
+    "ko": "출입국·외국인정책본부가 전자입국신고 서비스를 사칭하는 사이트를 확인했습니다. 공식 사이트에서는 결제 정보를 요구하지 않습니다.",
+    "my": "ကိုရီးယားနိုင်ငံထဲ ဝင်ရောက်ဖို့ အွန်လိုင်းကနေ ဖြည့်သွင်းရတဲ့ e-Arrival Card အတွက် အခကြေးငွေ ပေးစရာမလိုပါဘူး။ တရားဝင်ဝက်ဘ်ဆိုက်နဲ့ ဆင်တူအောင် ပြုလုပ်ထားတဲ့ ဆိုက်အတုတွေ တွေ့ရှိထားကြောင်း ကိုရီးယား လူဝင်မှုကြီးကြပ်ရေးဌာနက သတိပေးထားပါတယ်။"
+  },
+  "audience": {
+    "en": "Travellers who need an e-Arrival Card for Korea and anyone helping a family member prepare for a trip.",
+    "ko": "한국 입국을 위해 전자입국신고서를 작성하는 여행객과 가족의 입국 준비를 돕는 분들입니다.",
+    "my": "ကိုရီးယားကို လာတဲ့အခါ e-Arrival Card ဖြည့်ဖို့ လိုအပ်တဲ့ ခရီးသည်တွေနဲ့ မိသားစုဝင်တွေ ခရီးသွားဖို့ ကူညီပြင်ဆင်ပေးနေသူတွေနဲ့ သက်ဆိုင်ပါတယ်။"
+  },
+  "action": {
+    "en": "Save the official e-Arrival Card link below. If you are helping someone travel, send the official address so they can open it directly.",
+    "ko": "아래 전자입국신고서 공식 링크를 저장하세요. 가족의 입국을 돕고 있다면 공식 주소를 보내 직접 접속할 수 있게 해 주세요.",
+    "my": "အောက်က မူရင်းထုတ်ပြန်ချက်နဲ့အတူ ဖော်ပြထားတဲ့ တရားဝင် e-Arrival Card လင့်ခ်ကို သိမ်းထားပါ။ မိသားစုဝင်တွေ ကိုရီးယားလာဖို့ ပြင်ဆင်နေတယ်ဆိုရင် သူတို့ကိုလည်း အဲဒီလင့်ခ် ပို့ပေးနိုင်ပါတယ်။"
+  },
+  "source": "https://www.immigration.go.kr/bbs/immigration/47/604162/artclView.do",
+  "guide": "/guides/visa",
+  "sourceAgency": "법무부 출입국·외국인정책본부",
+  "sourceTitle": "전자입국신고서 유사사이트 주의 안내",
+  "sections": [
+    {
+      "title": {
+        "ko": "공식 안내에서 강조한 두 가지",
+        "my": "ဖောင်မဖြည့်ခင် ဘာတွေ စစ်သင့်သလဲ",
+        "en": "Two checks before entering your details"
+      },
+      "body": {
+        "ko": "출입국·외국인정책본부는 전자입국신고 서비스를 흉내 낸 사이트가 확인돼 이용자에게 주의를 당부했습니다. 공식 주소는 www.e-arrivalcard.go.kr입니다. 전자입국신고는 무료이며 결제 정보를 입력할 필요가 없습니다.",
+        "my": "ပထမဆုံး ဝက်ဘ်ဆိုက်လိပ်စာကို စစ်ပါ။ ကိုရီးယား လူဝင်မှုကြီးကြပ်ရေးဌာနက အတည်ပြုထားတဲ့ e-Arrival Card ဝက်ဘ်ဆိုက်လိပ်စာက www.e-arrivalcard.go.kr ဖြစ်ပါတယ်။\n\nဒုတိယအချက်က ငွေပေးချေဖို့ တောင်းဆိုသလားဆိုတာပါ။ တရားဝင်ဆိုက်မှာ ဖောင်တင်ဖို့ ဘဏ်ကတ်နံပါတ်နဲ့ ငွေပေးချေမှုဆိုင်ရာ အချက်အလက်တွေ ထည့်ပေးစရာ မလိုပါဘူး။",
+        "en": "Korea Immigration Service found sites that mimic the official arrival form. Check the address and whether the site asks for payment. The official address is www.e-arrivalcard.go.kr and filing is free."
+      }
+    },
+    {
+      "title": {
+        "ko": "휴대전화에서 주소를 확인하는 방법",
+        "my": "ဖုန်းနဲ့ ဖြည့်မယ်ဆိုရင် လိပ်စာကို ဘယ်လိုစစ်မလဲ",
+        "en": "How to check on a phone"
+      },
+      "body": {
+        "ko": "검색 결과에 표시된 사이트 이름과 브라우저 주소창의 실제 주소를 구분하세요. 주소가 일부만 보이면 주소창을 눌러 전체 주소를 확인합니다. 가족이 보내 준 링크를 열었을 때도 같은 방법으로 확인할 수 있습니다.",
+        "my": "ရှာဖွေမှုရလဒ်မှာ တွေ့ရတဲ့ ဝက်ဘ်ဆိုက်နာမည်ကိုပဲ ကြည့်ပြီး ဆုံးဖြတ်ရင် ဆိုက်အတုနဲ့ မှားနိုင်ပါတယ်။ ဝက်ဘ်စာမျက်နှာကို ဖွင့်ပြီး ဖုန်းရဲ့ လိပ်စာဘားကို တစ်ချက်နှိပ်ပါ။ လိပ်စာအပြည့်အစုံ ပေါ်လာရင် တရားဝင်လိပ်စာနဲ့ တိုက်ကြည့်ပါ။\n\nမိသားစုဝင် ဒါမှမဟုတ် သူငယ်ချင်း ပို့ပေးတဲ့ လင့်ခ်ကနေ ဝင်ရင်လည်း ဒီနည်းအတိုင်း စစ်နိုင်ပါတယ်။ မသေချာရင် အောက်က လူဝင်မှုကြီးကြပ်ရေးဌာနရဲ့ မူရင်းကြေညာချက်ကို ဖွင့်ပြီး အဲဒီထဲက လင့်ခ်ကနေ ပြန်ဝင်ပါ။",
+        "en": "Tap the address bar to reveal the full address. Compare it with the official domain, including when you followed a link sent by a relative. If unsure, open the immigration notice below and follow its link."
+      }
+    },
+    {
+      "title": {
+        "ko": "결제 화면이 나오면",
+        "my": "ငွေပေးချေဖို့ တောင်းဆိုလာရင် ဘာလုပ်ရမလဲ",
+        "en": "If you see a payment form"
+      },
+      "body": {
+        "ko": "예를 들어 신고 마지막 단계에서 카드 번호나 처리 수수료를 요구하면 입력을 중단하세요. 이 안내는 한국 입국을 위한 전자입국신고서에 관한 것입니다. 항공권 구매나 별도의 비자 관련 절차와 구분해 확인하세요.",
+        "my": "ဖောင်ဖြည့်ပြီး နောက်ဆုံးအဆင့်ရောက်မှ ကတ်နံပါတ် ထည့်ခိုင်းတာ၊ ဝန်ဆောင်ခ ပေးခိုင်းတာမျိုး ကြုံရင် ဆက်မဖြည့်ဘဲ အဲဒီစာမျက်နှာကို ပိတ်လိုက်ပါ။\n\nအခမဲ့လို့ ဖော်ပြထားတာက ကိုရီးယားနိုင်ငံထဲ ဝင်ရောက်ကြောင်း အွန်လိုင်းကနေ အကြောင်းကြားတဲ့ e-Arrival Card (전자입국신고서) ဝန်ဆောင်မှုအတွက်ပါ။ လေယာဉ်လက်မှတ်ခနဲ့ ဗီဇာလျှောက်ခတွေကို သီးခြားစီ စစ်ဆေးပါ။",
+        "en": "Stop if the last step asks for a card number or processing fee. This warning specifically concerns the Korean arrival declaration. Flights and separate visa procedures are distinct transactions."
+      }
+    }
+  ],
+  "references": [
+    {
+      "label": "Korea Immigration Service · e-Arrival Card warning (English)",
+      "url": "https://www.immigration.go.kr/bbs/immigration_eng/229/604164/artclView.do"
+    },
+    {
+      "label": "대한민국 전자입국신고서 · e-Arrival Card",
+      "url": "https://www.e-arrivalcard.go.kr/"
+    }
+  ]
+}

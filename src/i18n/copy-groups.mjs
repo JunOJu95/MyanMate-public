@@ -2,15 +2,16 @@ import references from './reference.json' with { type: 'json' };
 
 // Fixed groups keep translation IDs out of the editor's editable fields.
 const definitions = [
-  ['home', '홈페이지', '/'],
+  ['home', '한국어 수업 홈', '/courses'],
   ['courses', '과정 소개 · 한글 / TOPIK / KIIP', '/courses/hangul'],
   ['speaking', '말하기 과정', '/courses/speaking'],
-  ['teachers', '강사 소개', '/#teachers'],
-  ['enrollment', '수강 안내', '/#enrollment'],
-  ['faq', '자주 묻는 질문', '/'],
+  ['teachers', '강사 소개', '/courses#teachers'],
+  ['enrollment', '수강 안내', '/courses#enrollment'],
+  ['faq', '자주 묻는 질문', '/courses'],
   ['application', '신청서 · 안내와 오류 메시지', '/apply'],
   ['common', '메뉴 · 버튼 · 공통 문구', '/'],
   ['privacy', '개인정보 · 동의와 면책', '/privacy'],
+  ['news', '한국 소식', '/news'],
   ['blog', '블로그 화면', '/blog'],
   ['reviews', '후기 화면', '/reviews'],
   ['contact', '문의 화면', '/contact'],
@@ -43,7 +44,7 @@ function groupFor(key) {
   return ({
     home: 'legacyHome', learn: 'home', apply: 'application', request: 'application',
     nav: 'common', ui: 'common', btn: 'common', mobileCta: 'common', footer: 'common', motion: 'common',
-    blog: 'blog', reviews: 'reviews', dm: 'contact', about: 'about', story: 'about',
+    news: 'news', blog: 'blog', reviews: 'reviews', dm: 'contact', about: 'about', story: 'about',
     guides: 'guides', infoHub: 'guides', infoTopic: 'guides', visaPurpose: 'guides', content: 'guides',
     services: 'services', svcDetail: 'services',
   })[prefix];

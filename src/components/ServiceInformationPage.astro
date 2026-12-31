@@ -1,4 +1,5 @@
 ---
+import RelatedRoadieService from './RelatedRoadieService.astro';
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
 import InformationSection from './InformationSection.astro';
@@ -90,6 +91,7 @@ const detailSections = sections.filter(({ section }) => section.variant !== 'ove
           </a>
         </section>
         <Disclaimer k="content.disclaimer" class="service-info-disclaimer" />
+        <RelatedRoadieService id={informationId === 'career' ? 'resume' : informationId} />
       </article>
 
       {service && (

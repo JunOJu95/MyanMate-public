@@ -79,6 +79,114 @@
     "svcDetail.scope.freeNote": {
       "value": "ပထမဆုံး DM တွင် ဆောင်ရွက်နိုင်သည့်အတိုင်းအတာ၊ အချိန်နှင့် ကုန်ကျစရိတ်ကို အခမဲ့အတည်ပြုပါသည်။ သဘောတူပြီးနောက် လမ်းညွှန်မှုကို စတင်ပါသည်။",
       "reviewed": false
+    },
+    "services.menu.title": {
+      "value": "Roadie ဝန်ဆောင်မှုများ",
+      "reviewed": false
+    },
+    "services.menu.intro": {
+      "value": "ကိုရီးယားမှာ လိုအပ်တဲ့ ဝန်ဆောင်မှုကို ရွေးပြီး Telegram ကနေ Roadie ဆီ စျေးနှုန်းမေးပါ။",
+      "reviewed": false
+    },
+    "services.menu.all": {
+      "value": "အားလုံး",
+      "reviewed": false
+    },
+    "services.menu.embassy": {
+      "value": "သံရုံးနှင့် ဗီဇာ",
+      "reviewed": false
+    },
+    "services.menu.study": {
+      "value": "TOPIK · KIIP · ကျောင်း",
+      "reviewed": false
+    },
+    "services.menu.life": {
+      "value": "အိမ်ရှာ · အိမ်ပြောင်း · လေဆိပ်",
+      "reviewed": false
+    },
+    "services.menu.work": {
+      "value": "Resume · Supplier · SW",
+      "reviewed": false
+    },
+    "services.menu.inquire": {
+      "value": "မေးမြန်းမည်",
+      "reviewed": false
+    },
+    "services.menu.form": {
+      "value": "ဝန်ဆောင်မှု မေးမြန်းရန်",
+      "reviewed": false
+    },
+    "services.menu.how": {
+      "value": "ဝန်ဆောင်မှုရွေးပြီး မေးလိုတာ ရေးပါ။ မပို့ခင် Telegram မှာ စာပြန်စစ်လို့ ရပါတယ်။",
+      "reviewed": false
+    },
+    "services.menu.service": {
+      "value": "ဝန်ဆောင်မှု",
+      "reviewed": false
+    },
+    "services.menu.name": {
+      "value": "အမည် (ထည့်လိုပါက)",
+      "reviewed": false
+    },
+    "services.menu.when": {
+      "value": "ဘယ်အချိန် လိုပါသလဲ (ထည့်လိုပါက)",
+      "reviewed": false
+    },
+    "services.menu.message": {
+      "value": "မေးလိုသည်များ (ထည့်လိုပါက)",
+      "reviewed": false
+    },
+    "services.menu.quote": {
+      "value": "ဒီဝန်ဆောင်မှုရဲ့ စျေးနှုန်း သိချင်ပါတယ်။",
+      "reviewed": false
+    },
+    "services.menu.send": {
+      "value": "Telegram ဖွင့်ရန်",
+      "reviewed": false
+    },
+    "services.menu.copy": {
+      "value": "စာကို ကူးယူရန်",
+      "reviewed": false
+    },
+    "services.menu.copied": {
+      "value": "စာကို ကူးယူပြီးပါပြီ",
+      "reviewed": false
+    },
+    "services.menu.manual": {
+      "value": "အောက်ကစာကို ရွေးပြီး ကူးယူပါ။",
+      "reviewed": false
+    },
+    "services.menu.steps": {
+      "value": "ဝန်ဆောင်မှု ရယူပုံ",
+      "reviewed": false
+    },
+    "services.menu.pick": {
+      "value": "ကိုယ်လိုအပ်တာနဲ့ အကိုက်ညီဆုံး ဝန်ဆောင်မှုကို ရွေးပါ။",
+      "reviewed": false
+    },
+    "services.menu.ask": {
+      "value": "မေးလိုတာနဲ့ အဆင်ပြေမယ့်ရက်ကို Roadie ဆီ ပို့ပါ။",
+      "reviewed": false
+    },
+    "services.menu.confirm": {
+      "value": "စကားပြောခန်းမှာ စျေးနှုန်းကို ကြည့်ပြီး နောက်တစ်ဆင့်ကို ညှိနှိုင်းပါ။",
+      "reviewed": false
+    },
+    "services.menu.popular": {
+      "value": "လူသုံးများ",
+      "reviewed": false
+    },
+    "services.menu.fast": {
+      "value": "အမြန်",
+      "reviewed": false
+    },
+    "services.menu.group": {
+      "value": "1:1 · အဖွဲ့ငယ်",
+      "reviewed": false
+    },
+    "services.menu.price": {
+      "value": "DM မှ စျေးနှုန်းမေးပါ",
+      "reviewed": false
     }
   }
 }

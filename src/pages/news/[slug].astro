@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCredit from '../../components/NewsCredit.astro';
+import T from '../../components/T.astro';
+import LocalizedText from '../../components/LocalizedText.astro';
+import { defaultLang } from '../../i18n/ui';
+import { getPublishedNews } from '../../lib/news';
+import '../../styles/news.css';
+
+export async function getStaticPaths() {
+  const items = await getPublishedNews();
+  return items.map(({slug, entry}) => ({params:{slug}, props:{entry}}));
+}
+const { entry } = Astro.props;
+---
+<Base title={entry.headline[defaultLang] || entry.headline.en} description={entry.summary[defaultLang] || entry.summary.en} active="news" ogType="article">
+  <article class="news-page news-story">
+    <a href="/news">← <T k="news.title"/></a>
+    <header>
+      <T k={'news.' + entry.status} class="news-status"/>
+      <LocalizedText value={entry.headline} tag="h1"/>
+      <div class="news-meta">
+        <span><T k="news.announced"/> <time datetime={entry.announced}>{entry.announced}</time></span>
+        {entry.effective && entry.status !== 'proposal' && <span><T k="news.effective"/> <time datetime={entry.effective}>{entry.effective}</time></span>}
+        <NewsCredit entry={entry} />
+      </div>
+    </header>
+    <LocalizedText value={entry.summary} tag="p" class="news-lede"/>
+    {entry.sections.map(section => (
+      <section>
+        <LocalizedText value={section.title} tag="h2" />
+        <LocalizedText value={section.body} tag="p" class="news-body" />
+      </section>
+    ))}
+    <section><T k="news.audience" tag="h2"/><LocalizedText value={entry.audience} tag="p"/></section>
+    <section><T k="news.action" tag="h2"/><LocalizedText value={entry.action} tag="p"/></section>
+    <footer class="news-sources">
+      <T k="news.originals" tag="h2"/>
+      <ul>
+        <li>
+          <a href={entry.source}>
+            {entry.sourceTitle ? <span lang="ko">{entry.sourceTitle}</span> : <T k="news.source"/>} ↗
+          </a>
+        </li>
+        {entry.references.map(ref => <li><a href={ref.url}>{ref.label} ↗</a></li>)}
+      </ul>
+      {entry.guide && <a href={entry.guide}><T k="news.guide"/> →</a>}
+    </footer>
+  </article>
+</Base>

@@ -2330,5 +2330,245 @@
   "course.shortKiip": {
     "en": "KIIP",
     "ko": "KIIP"
+  },
+  "services.menu.title": {
+    "en": "Roadie service menu",
+    "ko": "로디 서비스 메뉴"
+  },
+  "services.menu.intro": {
+    "en": "Choose the help you need in Korea and ask Roadie for a quote on Telegram.",
+    "ko": "한국 생활에 필요한 서비스를 고르고 텔레그램으로 로디에게 견적을 문의하세요."
+  },
+  "services.menu.all": {
+    "en": "All",
+    "ko": "전체"
+  },
+  "services.menu.embassy": {
+    "en": "Embassy & Visa",
+    "ko": "대사관·비자"
+  },
+  "services.menu.study": {
+    "en": "TOPIK · KIIP · Uni",
+    "ko": "TOPIK · KIIP · 대학"
+  },
+  "services.menu.life": {
+    "en": "Housing · Moving · Pickup",
+    "ko": "주거 · 이사 · 픽업"
+  },
+  "services.menu.work": {
+    "en": "Resume · Supplier · SW",
+    "ko": "이력서 · 공급처 · SW"
+  },
+  "services.menu.inquire": {
+    "en": "Inquire",
+    "ko": "문의하기"
+  },
+  "services.menu.form": {
+    "en": "Your inquiry",
+    "ko": "서비스 문의"
+  },
+  "services.menu.how": {
+    "en": "Choose a service and add a question. You can review the message in Telegram before sending it.",
+    "ko": "서비스를 고르고 질문을 적어 주세요. 텔레그램에서 내용을 확인한 뒤 보낼 수 있어요."
+  },
+  "services.menu.service": {
+    "en": "Service",
+    "ko": "서비스"
+  },
+  "services.menu.name": {
+    "en": "Name (optional)",
+    "ko": "이름 (선택)"
+  },
+  "services.menu.when": {
+    "en": "When do you need help? (optional)",
+    "ko": "필요한 시기 (선택)"
+  },
+  "services.menu.message": {
+    "en": "Your question (optional)",
+    "ko": "질문 (선택)"
+  },
+  "services.menu.quote": {
+    "en": "I’d like a quote for this service.",
+    "ko": "이 서비스의 견적을 알고 싶어요."
+  },
+  "services.menu.send": {
+    "en": "Open Telegram",
+    "ko": "텔레그램 열기"
+  },
+  "services.menu.copy": {
+    "en": "Copy message",
+    "ko": "메시지 복사"
+  },
+  "services.menu.copied": {
+    "en": "Message copied",
+    "ko": "메시지를 복사했어요"
+  },
+  "services.menu.manual": {
+    "en": "Select and copy your message below.",
+    "ko": "아래 메시지를 선택해 복사하세요."
+  },
+  "services.menu.steps": {
+    "en": "How to book",
+    "ko": "이용 방법"
+  },
+  "services.menu.pick": {
+    "en": "Choose the service closest to what you need.",
+    "ko": "필요한 도움과 가장 가까운 서비스를 고르세요."
+  },
+  "services.menu.ask": {
+    "en": "Send your question and preferred date to Roadie.",
+    "ko": "로디에게 궁금한 점과 원하는 날짜를 보내세요."
+  },
+  "services.menu.confirm": {
+    "en": "Review the quote and agree on the next step in chat.",
+    "ko": "채팅으로 견적을 확인하고 다음 일정을 조율하세요."
+  },
+  "services.menu.popular": {
+    "en": "Popular",
+    "ko": "인기"
+  },
+  "services.menu.fast": {
+    "en": "Fast Slot",
+    "ko": "빠른 접수"
+  },
+  "services.menu.group": {
+    "en": "1:1 · Small Group",
+    "ko": "1:1 · 소그룹"
+  },
+  "services.menu.price": {
+    "en": "DM for quote",
+    "ko": "메시지로 견적 문의"
+  },
+  "infoHub.nav": {
+    "en": "Guides",
+    "ko": "생활 가이드"
+  },
+  "infoHub.headline": {
+    "en": "Your guide to life in Korea",
+    "ko": "한국 생활, 어디서부터 시작할까요?"
+  },
+  "infoHub.lead": {
+    "en": "Find answers about visas, housing, work and study in your language. Start with the question on your mind.",
+    "ko": "비자부터 집 구하기, 취업, 유학까지. 지금 궁금한 것부터 편한 언어로 찾아보세요."
+  },
+  "infoHub.search": {
+    "en": "Search the guides",
+    "ko": "가이드 검색"
+  },
+  "infoHub.placeholder": {
+    "en": "Try housing, TOPIK or D-2",
+    "ko": "예: 집 구하기, TOPIK, D-2"
+  },
+  "infoHub.empty": {
+    "en": "No matching guides. Try a shorter search or browse the topics below.",
+    "ko": "검색 결과가 없어요. 검색어를 줄이거나 아래 주제를 살펴보세요."
+  },
+  "infoHub.questions": {
+    "en": "Where should I start?",
+    "ko": "무엇이 궁금하세요?"
+  },
+  "infoHub.rent": {
+    "en": "What should I check before renting a home?",
+    "ko": "집을 빌리기 전에 무엇을 확인해야 하나요?"
+  },
+  "infoHub.exam": {
+    "en": "Should I take TOPIK or KIIP?",
+    "ko": "TOPIK과 KIIP 중 무엇을 준비할까요?"
+  },
+  "infoHub.resume": {
+    "en": "How do I write a résumé for a job in Korea?",
+    "ko": "한국 취업용 이력서는 어떻게 쓰나요?"
+  },
+  "infoHub.topics": {
+    "en": "Browse by topic",
+    "ko": "주제별로 찾아보기"
+  },
+  "infoHub.articles": {
+    "en": "From the MyanMate blog",
+    "ko": "MyanMate 블로그에서 읽기"
+  },
+  "infoHub.allGuides": {
+    "en": "All guides",
+    "ko": "전체 가이드"
+  },
+  "infoHub.relatedHelp": {
+    "en": "Want a hand with this?",
+    "ko": "이 주제로 도움이 필요하세요?"
+  },
+  "news.nav": {
+    "en": "News",
+    "ko": "소식"
+  },
+  "news.title": {
+    "en": "Korea Updates",
+    "ko": "한국 생활 소식"
+  },
+  "news.lead": {
+    "en": "News and rule changes for foreign residents. See who is affected, when a change starts and where to check the official notice.",
+    "ko": "외국인 주민을 위한 생활 소식과 제도 변경을 전합니다. 적용 대상, 시행일과 공식 안내를 확인하세요."
+  },
+  "news.empty": {
+    "en": "Updates will appear here as they are published.",
+    "ko": "새 소식이 게시되면 여기에 표시됩니다."
+  },
+  "news.notice": {
+    "en": "Public notice",
+    "ko": "공식 안내"
+  },
+  "news.adopted": {
+    "en": "Confirmed change",
+    "ko": "확정된 변경"
+  },
+  "news.proposal": {
+    "en": "Proposal",
+    "ko": "제안·검토 중"
+  },
+  "news.announced": {
+    "en": "Announced",
+    "ko": "발표일"
+  },
+  "news.effective": {
+    "en": "Effective from",
+    "ko": "시행일"
+  },
+  "news.change": {
+    "en": "What changed",
+    "ko": "주요 내용"
+  },
+  "news.audience": {
+    "en": "Who it affects",
+    "ko": "적용 대상"
+  },
+  "news.action": {
+    "en": "What you can do",
+    "ko": "확인할 사항"
+  },
+  "news.source": {
+    "en": "Open the original notice",
+    "ko": "원문 보기"
+  },
+  "news.guide": {
+    "en": "Read the related guide",
+    "ko": "관련 가이드 읽기"
+  },
+  "news.latest": {
+    "en": "Latest news",
+    "ko": "최신 소식"
+  },
+  "news.all": {
+    "en": "All news",
+    "ko": "전체 소식"
+  },
+  "news.read": {
+    "en": "Read full story",
+    "ko": "기사 전문 읽기"
+  },
+  "news.credit": {
+    "en": "Source",
+    "ko": "출처"
+  },
+  "news.originals": {
+    "en": "Official sources",
+    "ko": "공식 자료"
   }
 }

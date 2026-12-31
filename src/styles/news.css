@@ -1,0 +1,28 @@
+.news-page {max-width:850px; margin:auto; padding:clamp(30px,6vw,68px) clamp(20px,4vw,40px) 80px; color:#302a25}
+.news-page header {padding-bottom:24px; border-bottom:1px solid #d7c7b8}
+.news-page h1 {font-size:clamp(2rem,4vw,3.6rem); letter-spacing:-.035em; line-height:1.15; margin:0 0 14px}
+.news-intro,.news-page p {max-width:66ch; line-height:1.7; color:#64554a}
+.news-page h2 {font-size:clamp(1.15rem,2vw,1.55rem); margin:14px 0 6px}
+.news-row {padding:26px 0; border-bottom:1px solid #ded2c7}
+.news-meta,.news-row-links {display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px}
+.news-meta {color:#68594e; font-size:.88rem}
+.news-status {background:#f3e5d8; color:#794021; display:inline-block; padding:4px 9px; border-radius:6px; font-size:.85rem; font-weight:650}
+.news-page a {color:#884122; text-decoration:underline; text-underline-offset:.19em}
+.news-row h2 a {color:inherit}
+.news-story header {margin:24px 0}
+.news-story h1 {margin:12px 0 18px}
+.news-row-links {margin-top:14px;justify-content:space-between;font-size:.93rem}
+.news-row-links > a {font-weight:650}
+.news-credit {display:inline-flex;gap:6px;align-items:baseline;flex-wrap:wrap;color:#68594e;font-size:.88rem}
+.news-story p {font-size:1.05rem;color:#413931;margin:10px 0;overflow-wrap:anywhere}
+.news-story .news-lede {font-size:1.15rem;color:#302a25}
+.news-story .news-body {white-space:pre-line}
+.news-story section {margin-block:32px}
+.news-sources {padding:16px 0;border-top:1px solid #ded2c7}
+.news-sources ul {padding-inline-start:1.3em;margin:10px 0 24px}
+.news-sources li {margin-block:10px;line-height:1.7;overflow-wrap:anywhere}
+.news-sources [lang="ko"],.news-credit [lang="ko"] {font-family:'Gothic A1','Noto Sans KR',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body.lang-my .news-page p {line-height:2}
+body.lang-my .news-story h1 {font-size:clamp(1.55rem,3.5vw,2.6rem)}
+body.lang-my .news-page h2 {font-size:clamp(1.12rem,2.6vw,1.38rem)}
+body.lang-my .news-page h1,body.lang-my .news-page h2 {line-height:1.65;letter-spacing:normal}

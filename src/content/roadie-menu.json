@@ -1,0 +1,259 @@
+{
+  "items": [
+    {
+      "category": "embassy",
+      "badge": "popular",
+      "title": {
+        "en": "Passport & Seal Proxy Pickup",
+        "my": "Passport ကိုယ်စားထုတ် / Seal ကိုယ်စားထုတ်",
+        "ko": "여권·도장 대리 수령"
+      },
+      "description": {
+        "en": "Skip taking a day off or traveling to Hannam-dong. We pick up your passport or seal at the Myanmar Embassy and send photo proof before courier delivery.",
+        "my": "အလုပ်ပျက် ခရီးပန်းစရာမလိုဘဲ ဟန်နမ်ဒုံ မြန်မာသံရုံးမှ Passport နှင့် Seal ကို ကိုယ်စားထုတ်ယူပြီး ဓာတ်ပုံအတည်ပြုချက်ဖြင့် ပါဆယ် (Courier) ပို့ပေးပါသည်။",
+        "ko": "한남동 미얀마 대사관에서 여권이나 도장을 대신 수령하고, 확인 사진을 보낸 뒤 택배로 전달합니다."
+      },
+      "id": "proxy"
+    },
+    {
+      "category": "embassy",
+      "badge": "popular",
+      "title": {
+        "en": "Passport Renewal Docs · Form Fill & Print",
+        "my": "Passport သက်တမ်းတိုး စာရွက်စာတမ်း (Form ဖြည့် + Print ထုတ်ပို့)",
+        "ko": "여권 갱신 서류 작성·출력"
+      },
+      "description": {
+        "en": "Made for anyone who has trouble printing or filling out forms. We fill in your passport renewal forms, print all required documents, and send them to you.",
+        "my": "Print ထုတ်ရန် ခက်ခဲသူများနှင့် ဖောင်ဖြည့်ရန် အခက်အခဲရှိသူများအတွက် Passport သက်တမ်းတိုးရန် လိုအပ်သော စာရွက်စာတမ်းများကို ဖောင်ဖြည့်ပေးပြီး Print ထုတ်၍ ပို့ပေးပါသည်။",
+        "ko": "여권 갱신 양식 작성과 구비서류 출력을 도와 완성된 서류를 보내 드립니다."
+      },
+      "id": "passport_docs"
+    },
+    {
+      "category": "embassy",
+      "badge": "none",
+      "title": {
+        "en": "Myanmar Embassy Booking",
+        "my": "သံရုံး Passport ရက်ချိန်း Booking",
+        "ko": "미얀마 대사관 방문 예약"
+      },
+      "description": {
+        "en": "GlowMate appointment slot monitoring and fast booking support when monthly embassy slots open.",
+        "my": "လစဉ် သံရုံးရက်ချိန်း (GlowMate) ဖွင့်ချိန်တွင် ရက်ချိန်းအမြန်ဆုံး ရရှိအောင် ကူညီပေးပါသည်။",
+        "ko": "GlowMate로 예약 가능 시간을 확인하고 매월 대사관 예약이 열릴 때 신속하게 예약을 도와드립니다."
+      },
+      "id": "embassy"
+    },
+    {
+      "category": "embassy",
+      "badge": "none",
+      "title": {
+        "en": "Korea Visa & ARC Services",
+        "my": "ကိုရီးယား ဗီဇာ နှင့် ARC ဝန်ဆောင်မှု",
+        "ko": "한국 비자·외국인등록증 서비스"
+      },
+      "description": {
+        "en": "Document checklist, HiKorea appointment booking, and guidance for D-2, D-10, E-7, and visa extensions or changes.",
+        "my": "D-2, D-10, E-7 ဗီဇာသက်တမ်းတိုးခြင်း၊ ဗီဇာပြောင်းခြင်းနှင့် HiKorea ရက်ချိန်း/စာရွက်စာတမ်း စစ်ဆေးကူညီပေးပါသည်။",
+        "ko": "서류 체크리스트와 하이코리아 방문 예약, D-2·D-10·E-7 등 비자 연장 및 체류자격 변경을 안내합니다."
+      },
+      "id": "visa"
+    },
+    {
+      "category": "study",
+      "badge": "fast",
+      "title": {
+        "en": "TOPIK Registration & Seat Change",
+        "my": "TOPIK စာမေးပွဲ လျှောက်ထားခြင်းနှင့် နေရာပြောင်း",
+        "ko": "TOPIK 접수·시험장 변경"
+      },
+      "description": {
+        "en": "TOPIK I & II seat registration, payment guidance, and test-center change support before deadlines.",
+        "my": "TOPIK I နှင့် II စာမေးပွဲ နေရာလျှောက်ထားခြင်း၊ ငွေပေးချေမှု လမ်းညွှန်ခြင်းနှင့် စာမေးပွဲခန်း ပြောင်းလဲပေးခြင်း ဝန်ဆောင်မှု ဖြစ်ပါသည်။",
+        "ko": "TOPIK I·II 좌석 접수, 응시료 결제 안내와 기한 내 시험장 변경을 도와드립니다."
+      },
+      "id": "topik"
+    },
+    {
+      "category": "study",
+      "badge": "none",
+      "title": {
+        "en": "KIIP Registration & Prep",
+        "my": "KIIP စာမေးပွဲ လျှောက်ထားခြင်းနှင့် ပြင်ဆင်မှု",
+        "ko": "KIIP 등록·평가 준비"
+      },
+      "description": {
+        "en": "KIIP account setup, pre-evaluation registration, level-test guidance, and exam date alerts.",
+        "my": "KIIP စာရင်းသွင်းခြင်း၊ Pre-evaluation လျှောက်ထားခြင်းနှင့် စာမေးပွဲရက် အချိန်မီ လမ်းညွှန်ပေးခြင်း။",
+        "ko": "사회통합프로그램 계정 개설, 사전평가 접수, 레벨 테스트 안내와 시험 일정 알림을 제공합니다."
+      },
+      "id": "kiip"
+    },
+    {
+      "category": "study",
+      "badge": "group",
+      "title": {
+        "en": "TOPIK I Class (1:1 & Small Group)",
+        "my": "TOPIK I သင်တန်း (တစ်ဦးချင်း / Small Group)",
+        "ko": "TOPIK I 수업 (1:1·소그룹)"
+      },
+      "description": {
+        "en": "Focused TOPIK I (Level 1–2) listening and reading prep in 1-on-1 or small group classes.",
+        "my": "TOPIK I (Level 1–2) အတွက် Listening နှင့် Reading ကို တစ်ဦးချင်း (1:1) သို့မဟုတ် အဖွဲ့ငယ်ဖြင့် အထူးလေ့ကျင့်သင်ကြားပေးပါသည်။",
+        "ko": "1:1 또는 소그룹으로 TOPIK I 1~2급 듣기와 읽기를 집중 연습합니다."
+      },
+      "id": "topik1_class"
+    },
+    {
+      "category": "study",
+      "badge": "group",
+      "title": {
+        "en": "TOPIK II Class (1:1 & Small Group)",
+        "my": "TOPIK II သင်တန်း (တစ်ဦးချင်း / Small Group)",
+        "ko": "TOPIK II 수업 (1:1·소그룹)"
+      },
+      "description": {
+        "en": "TOPIK II (Level 3–6) writing, reading, and listening prep with past-paper practice in 1:1 or small group classes.",
+        "my": "TOPIK II (Level 3–6) အတွက် အရေး (Writing)၊ အဖတ်နှင့် အနားထောင်စွမ်းရည်များကို မေးခွန်းဟောင်းများဖြင့် 1:1 သို့မဟုတ် အဖွဲ့ငယ် (Small Group) ဖြင့် စနစ်တကျ သင်ကြားပေးပါသည်။",
+        "ko": "1:1 또는 소그룹으로 기출문제를 풀며 TOPIK II 3~6급 쓰기·읽기·듣기를 준비합니다."
+      },
+      "id": "topik2_class"
+    },
+    {
+      "category": "study",
+      "badge": "group",
+      "title": {
+        "en": "KIIP Class (1:1 & Small Group)",
+        "my": "KIIP သင်တန်း (တစ်ဦးချင်း / Small Group)",
+        "ko": "KIIP 수업 (1:1·소그룹)"
+      },
+      "description": {
+        "en": "KIIP level prep, midterm & comprehensive exam coaching, and interview practice in 1:1 or small groups.",
+        "my": "KIIP Level အလိုက် သင်ခန်းစာများ၊ Midterm/Comprehensive စာမေးပွဲနှင့် Interview များအတွက် 1:1 သို့မဟုတ် အဖွဲ့ငယ် (Small Group) ဖြင့် စနစ်တကျ လေ့ကျင့်သင်ကြားပေးပါသည်။",
+        "ko": "1:1 또는 소그룹으로 단계별 학습, 중간·종합평가와 면접을 준비합니다."
+      },
+      "id": "kiip_class"
+    },
+    {
+      "category": "study",
+      "badge": "none",
+      "title": {
+        "en": "Korean Language Support",
+        "my": "ကိုရီးယားစာ သင်ကြားရေးနှင့် လေ့ကျင့်မှု",
+        "ko": "한국어 학습 지원"
+      },
+      "description": {
+        "en": "Practical Korean learning support, speaking practice, and study guidance for daily life and exams.",
+        "my": "နေ့စဉ်သုံး ကိုရီးယားစကားပြော လေ့ကျင့်ခြင်းနှင့် စာမေးပွဲအတွက် လိုအပ်သော ကိုရီးယားစာများကို စနစ်တကျ ကူညီသင်ကြားပေးပါသည်။",
+        "ko": "일상생활과 시험에 필요한 한국어를 익힐 수 있도록 회화 연습과 학습 방법을 안내합니다."
+      },
+      "id": "korean"
+    },
+    {
+      "category": "study",
+      "badge": "none",
+      "title": {
+        "en": "University & Grad School Prep",
+        "my": "တက္ကသိုလ် နှင့် မဟာဘွဲ့ လျှောက်ထားမှု",
+        "ko": "대학·대학원 입학 준비"
+      },
+      "description": {
+        "en": "Korean university & graduate school admission checklists, study plans, and application document review.",
+        "my": "ကိုရီးယား တက္ကသိုလ်/မဟာဘွဲ့ လျှောက်ထားရန် စာရွက်စာတမ်း စစ်ဆေးခြင်းနှင့် Study Plan ကူညီပြင်ဆင်ပေးခြင်း။",
+        "ko": "한국 대학·대학원 입학 체크리스트와 학업계획서를 함께 살펴보고 지원 서류를 검토합니다."
+      },
+      "id": "university"
+    },
+    {
+      "category": "life",
+      "badge": "none",
+      "title": {
+        "en": "Airport Pickup & Arrival Help",
+        "my": "လေဆိပ်ကြိုပို့ ဝန်ဆောင်မှု (Airport Pickup)",
+        "ko": "공항 픽업·입국 지원"
+      },
+      "description": {
+        "en": "Incheon & Gimpo Airport pickup, luggage help, SIM/T-money guidance, and safe ride straight to your accommodation.",
+        "my": "Incheon နှင့် Gimpo လေဆိပ်မှ ကြိုဆိုပေးခြင်း၊ ပစ္စည်းသယ်ဆောင်ကူညီခြင်း၊ SIM / T-money လမ်းညွှန်ခြင်းနှင့် နေထိုင်မည့်နေရာအရောက် ဘေးကင်းစွာ ပို့ဆောင်ပေးပါသည်။",
+        "ko": "인천·김포공항에서 픽업하여 숙소까지 이동하고, 짐 운반과 유심·티머니 이용을 도와드립니다."
+      },
+      "id": "airport"
+    },
+    {
+      "category": "life",
+      "badge": "none",
+      "title": {
+        "en": "Housing & Room Search",
+        "my": "အိမ်ခန်း / One-room ရှာဖွေပေးခြင်း",
+        "ko": "집·방 찾기"
+      },
+      "description": {
+        "en": "Help finding one-rooms, studios, or apartments in Korea, checking deposit/monthly terms, and reviewing contracts.",
+        "my": "ကိုရီးယားတွင် One-room/အိမ်ခန်း ရှာဖွေခြင်း၊ စပေါ်/လစဉ်ကြေး စစ်ဆေးခြင်းနှင့် အိမ်ငှားစာချုပ် စစ်ဆေးကူညီပေးခြင်း။",
+        "ko": "한국에서 원룸·스튜디오·아파트를 찾고 보증금과 월세 조건, 계약서를 확인할 수 있도록 도와드립니다."
+      },
+      "id": "housing"
+    },
+    {
+      "category": "life",
+      "badge": "none",
+      "title": {
+        "en": "Moving Home & Transport",
+        "my": "အိမ်ပြောင်းကား နှင့် ပစ္စည်းသယ် ဝန်ဆောင်မှု",
+        "ko": "이사·운송"
+      },
+      "description": {
+        "en": "Coordinating moving vans, packing/transport quotes, and smooth schedule booking when you move.",
+        "my": "အိမ်ပြောင်းရွှေ့ရန် ကားချိတ်ဆက်ပေးခြင်း၊ စျေးနှုန်းမေးမြန်းပေးခြင်းနှင့် ပြောင်းရွှေ့မည့်ရက် စီစဉ်ပေးခြင်း။",
+        "ko": "이삿짐 차량을 알아보고 포장·운송 견적과 이사 일정 예약을 조율합니다."
+      },
+      "id": "moving"
+    },
+    {
+      "category": "work",
+      "badge": "none",
+      "title": {
+        "en": "Resume & Job Application Help",
+        "my": "Resume ပြင်ဆင်ခြင်း နှင့် အလုပ်လျှောက်မှု",
+        "ko": "이력서·입사 지원"
+      },
+      "description": {
+        "en": "Job-ready Korean and English resumes, self-introduction letters, and application formatting for Korea jobs.",
+        "my": "ကိုရီးယားတွင် အလုပ်လျှောက်ထားရန် အင်္ဂလိပ်/ကိုရီးယား Resume နှင့် Self-introduction စာများကို စနစ်တကျ ပြင်ဆင်ကူညီပေးပါသည်။",
+        "ko": "한국 취업에 필요한 국문·영문 이력서, 자기소개서와 지원 서류 양식을 준비합니다."
+      },
+      "id": "resume"
+    },
+    {
+      "category": "work",
+      "badge": "none",
+      "title": {
+        "en": "Korea Product & Supplier Sourcing",
+        "my": "Supplier နှင့် ကုန်ပစ္စည်း ရှာဖွေချိတ်ဆက်ခြင်း",
+        "ko": "한국 제품·공급처 소싱"
+      },
+      "description": {
+        "en": "Finding verified Korean wholesalers, factories, and product suppliers with direct inquiry support.",
+        "my": "ကိုရီးယားရှိ ကုန်ပစ္စည်းထုတ်လုပ်သူ/လက်ကား Supplier များ ရှာဖွေပေးခြင်းနှင့် ချိတ်ဆက်မေးမြန်းပေးခြင်း။",
+        "ko": "검증된 한국 도매업체, 제조사와 제품 공급처를 찾아 직접 문의할 수 있도록 도와드립니다."
+      },
+      "id": "supplier"
+    },
+    {
+      "category": "work",
+      "badge": "none",
+      "title": {
+        "en": "Software & AI Services",
+        "my": "Software နှင့် AI နည်းပညာ ဝန်ဆောင်မှု",
+        "ko": "소프트웨어·AI 서비스"
+      },
+      "description": {
+        "en": "Web pages, automation scripts, custom tools, and practical AI workflow setup for individuals or small businesses.",
+        "my": "Website များ၊ Automation tool များနှင့် လုပ်ငန်းသုံး AI စနစ်များကို လိုအပ်ချက်နှင့်အညီ တည်ဆောက်ပေးပါသည်။",
+        "ko": "개인과 소규모 사업자를 위한 웹페이지, 자동화 스크립트, 맞춤 도구와 AI 업무 환경을 구축합니다."
+      },
+      "id": "software"
+    }
+  ]
+}

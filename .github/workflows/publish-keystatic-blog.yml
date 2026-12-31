@@ -17,6 +17,7 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     outputs:
+      contains_news: ${{ steps.content.outputs.contains_news }}
       contains_reviews: ${{ steps.content.outputs.contains_reviews }}
       contains_ui_copy: ${{ steps.content.outputs.contains_ui_copy }}
     steps:
@@ -25,7 +26,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Allow blog, review and Myanmar copy content files only
+      - name: Allow blog, news, review and Myanmar copy content files only
         id: content
         shell: bash
         run: |
@@ -38,22 +39,25 @@ jobs:
           fi
 
           invalid_files=()
+          contains_news=false
           contains_reviews=false
           contains_ui_copy=false
           for file in "${changed_files[@]}"; do
             case "$file" in
               src/content/posts/*|src/content/blog-media/*) ;;
+              src/content/news/*.json) contains_news=true ;;
               src/content/reviews/*) contains_reviews=true ;;
               src/content/ui-copy/*.json) contains_ui_copy=true ;;
               *) invalid_files+=("$file") ;;
             esac
           done
 
+          echo "contains_news=$contains_news" >> "$GITHUB_OUTPUT"
           echo "contains_reviews=$contains_reviews" >> "$GITHUB_OUTPUT"
           echo "contains_ui_copy=$contains_ui_copy" >> "$GITHUB_OUTPUT"
 
           if (( ${#invalid_files[@]} > 0 )); then
-            echo "Keystatic publishing only accepts blog, review and Myanmar copy content files:"
+            echo "Keystatic publishing only accepts blog, news, review and Myanmar copy content files:"
             printf '  %s\n' "${invalid_files[@]}"
             exit 1
           fi
@@ -106,6 +110,9 @@ jobs:
             elif [[ "${{ needs.validate.outputs.contains_reviews }}" == "true" ]]; then
               pr_title="Review Korean class testimonials: $article_name"
               pr_body="Korean class review changes need a manual check against the student's Google Form publication consent before merging. Private feedback and application names must stay out of public content."
+            elif [[ "${{ needs.validate.outputs.contains_news }}" == "true" ]]; then
+              pr_title="Review Korea Updates: $article_name"
+              pr_body="Check the notice, its status, the people affected, and the effective date against the linked official source."
             else
               pr_title="Publish Keystatic blog: $article_name"
               pr_body="Created automatically after the Keystatic blog save passed the content-only, accessibility, and build checks."
@@ -121,7 +128,7 @@ jobs:
           echo "url=$pr_url" >> "$GITHUB_OUTPUT"
 
       - name: Squash merge and publish
-        if: needs.validate.outputs.contains_reviews == 'false' && needs.validate.outputs.contains_ui_copy == 'false'
+        if: needs.validate.outputs.contains_news == 'false' && needs.validate.outputs.contains_reviews == 'false' && needs.validate.outputs.contains_ui_copy == 'false'
         env:
           GH_TOKEN: ${{ github.token }}
           PR_URL: ${{ steps.pull-request.outputs.url }}

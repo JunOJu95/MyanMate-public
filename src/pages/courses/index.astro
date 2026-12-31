@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import T from '../../components/T.astro';
+import Teachers from '../../components/Teachers.astro';
+import EnrollmentSteps from '../../components/EnrollmentSteps.astro';
+import LearningFaq from '../../components/LearningFaq.astro';
+import ConsultationCta from '../../components/ConsultationCta.astro';
+import LearningIcon from '../../components/LearningIcon.astro';
+import HeroGallery from '../../components/HeroGallery.astro';
+import CourseCarousel from '../../components/CourseCarousel.astro';
+import LearningPhoto from '../../components/LearningPhoto.astro';
+import { getPosts } from '../../lib/content';
+import { t } from '../../i18n/ui';
+import '../../styles/learning.css';
+import '../../styles/redesign.css';
+const published = (await getPosts()).filter(post => !post.draft);
+// Prioritize existing published learning articles without publishing any drafts.
+const posts = [...published.filter(post => post.category === 'korean'),
+ ...published.filter(post => post.category === 'study'),
+ ...published.filter(post => post.category !== 'korean' && post.category !== 'study')].slice(0,2);
+---
+<Base title={t('learn.nav')} description={t('learn.lead')} active="courses">
+<div class="mm-home">
+ <section class="mm-hero-band"><div class="wrap mm-hero">
+  <div class="mm-hero-copy" data-mm-reveal="intro"><T k="learn.title" tag="h1" /><T k="learn.lead" tag="p" class="mm-hero-lead" />
+   <div class="mm-hero-actions"><a class="btn pri mm-hero-button" href="/apply" data-event="class_apply_home"><T k="learn.apply" /><LearningIcon name="arrow" size={20} /></a>
+   <a class="mm-text-link mm-browse" href="#courses"><T k="learn.browse" /><LearningIcon name="down" size={18} /></a></div>
+   <p class="mm-hero-helper"><T k="redesign.reply" /><span class="helper-divider" aria-hidden="true">·</span><T k="redesign.private" /></p>
+  </div>
+  <HeroGallery />
+ </div></section>
+ <div class="mm-home-surface">
+ <CourseCarousel />
+ <Teachers />
+ <EnrollmentSteps />
+ <LearningFaq />
+ <ConsultationCta />
+ <section class="wrap mm-blog" data-mm-reveal><div class="mm-blog-heading"><T k="learn.blog" tag="h2" /><a class="mm-text-link" href="/blog"><T k="redesign.blogAll" /><LearningIcon name="arrow" size={20} /></a></div>
+  <div class="mm-blog-list">{posts.map((post,i) => <a href={`/blog/${post.slug}`}>
+   {post.cover ? <div class="mm-blog-photo"><img src={post.cover} alt="" loading="lazy" decoding="async" width="1200" height="800" /></div> : <LearningPhoto scene={i === 0 ? 'conversation' : 'enrollment'} />}
+   <div class="mm-blog-caption"><span lang={post.lang}>{post.headline}</span><LearningIcon name="arrow" /></div>
+  </a>)}</div>
+ </section>
+ </div>
+</div>
+</Base>

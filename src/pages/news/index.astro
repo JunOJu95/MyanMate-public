@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCredit from '../../components/NewsCredit.astro';
+import T from '../../components/T.astro';
+import LocalizedText from '../../components/LocalizedText.astro';
+import { t } from '../../i18n/ui';
+import { getPublishedNews } from '../../lib/news';
+import '../../styles/news.css';
+
+const stories = await getPublishedNews();
+---
+<Base title={t('news.title')} description={t('news.lead')} active="news">
+  <div class="news-page">
+    <header><T k="news.title" tag="h1"/><T k="news.lead" tag="p" class="news-intro"/></header>
+    {stories.length === 0 && <T k="news.empty" tag="p"/>}
+    {stories.map(({slug, entry}) => <article class="news-row">
+      <div class="news-meta"><T k={'news.' + entry.status} class="news-status"/> <span><T k="news.announced"/> <time datetime={entry.announced}>{entry.announced}</time></span></div>
+      <h2><a href={'/news/' + slug}><LocalizedText value={entry.headline}/></a></h2>
+      <LocalizedText value={entry.summary} tag="p"/>
+      <div class="news-row-links">
+        <a href={'/news/' + slug}><T k="news.read"/> <span aria-hidden="true">→</span></a>
+        <NewsCredit entry={entry} />
+      </div>
+    </article>)}
+  </div>
+</Base>

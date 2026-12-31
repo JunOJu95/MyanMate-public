@@ -1,4 +1,5 @@
 ---
+import RelatedRoadieService from '../../components/RelatedRoadieService.astro';
 import Base from '../../layouts/Base.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import Icon from '../../components/Icon.astro';
@@ -20,6 +21,13 @@ if (!data) return Astro.redirect('/blog');
 const { meta, bodyHtml } = data;
 const date = meta.publishedDate ?? '';
 const reviewed = meta.lastReviewed ?? '';
+const relatedServices: Record<string, string> = {
+  'renting-house-in-korea': 'housing',
+  'what-need-to-prepare-for-parttime-interview': 'resume',
+  'which-korean-exam-should-you-take': 'korean',
+  'what-is-arc-in-korea': 'visa',
+};
+const categoryServices: Record<string, string> = { visa: 'visa', study: 'university', korean: 'korean' };
 const categoryKey = 'blog.filter.' + meta.category;
 const site = Astro.site;
 const canonicalUrl = site ? new URL(`/blog/${meta.slug}`, site).href : `/blog/${meta.slug}`;
@@ -178,7 +186,7 @@ const faqStructuredData = faqItems.length > 0
         <span class="blog-disclaimer-icon" aria-hidden="true"><Icon name="shield" size={30} /></span>
         <Disclaimer k="content.disclaimer" />
       </div>
-      <aside class="learn-banner"><T k="learn.blogCta" tag="h2" /><a href="/apply" class="btn pri" data-event="class_apply_blog"><T k="learn.apply" /></a></aside>
+      <RelatedRoadieService id={relatedServices[meta.slug] ?? categoryServices[meta.category]} />
     </article>
   </div>
 

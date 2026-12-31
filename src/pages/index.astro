@@ -1,46 +1,159 @@
 ---
 import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
 import T from '../components/T.astro';
-import Teachers from '../components/Teachers.astro';
-import EnrollmentSteps from '../components/EnrollmentSteps.astro';
-import LearningFaq from '../components/LearningFaq.astro';
-import ConsultationCta from '../components/ConsultationCta.astro';
-import LearningIcon from '../components/LearningIcon.astro';
-import HeroGallery from '../components/HeroGallery.astro';
-import CourseCarousel from '../components/CourseCarousel.astro';
-import LearningPhoto from '../components/LearningPhoto.astro';
-import { getPosts } from '../lib/content';
+import LocalizedText from '../components/LocalizedText.astro';
+import PostCard from '../components/PostCard.astro';
+import { guideCategories } from '../data/guide-categories';
+import { getGuides, getServiceContents, getPosts } from '../lib/content';
 import { t } from '../i18n/ui';
-import '../styles/learning.css';
-import '../styles/redesign.css';
-const published = (await getPosts()).filter(post => !post.draft);
-// Prioritize existing published learning articles without publishing any drafts.
-const posts = [...published.filter(post => post.category === 'korean'),
- ...published.filter(post => post.category === 'study'),
- ...published.filter(post => post.category !== 'korean' && post.category !== 'study')].slice(0,2);
+import { getPublishedNews } from '../lib/news';
+
+const [guides, topics, posts, news] = await Promise.all([
+  getGuides(), getServiceContents(), getPosts(), getPublishedNews(),
+]);
+const latest = news[0];
+const entries = [
+  ...guideCategories.map(c => ({ href: c.href, title: c.title })),
+  ...Object.entries(topics).map(([slug, topic]) => ({ href: '/guides/' + slug, title: topic.title })),
+  ...guides.map(g => ({ href: '/guides/' + g.slug, title: { en: g.en.title, ko: g.ko.title, my: g.my.title } })),
+];
+const published = posts.filter(post => !post.draft);
+const questions = [
+  {key:'infoHub.rent', href:'/guides/housing', icon:'housing'},
+  {key:'infoHub.exam', href:'/guides/topik-vs-kiip', icon:'study'},
+  {key:'infoHub.resume', href:'/guides/resume', icon:'jobs'},
+];
 ---
-<Base title={t('learn.nav')} description={t('learn.lead')} active="home">
-<div class="mm-home">
- <section class="mm-hero-band"><div class="wrap mm-hero">
-  <div class="mm-hero-copy" data-mm-reveal="intro"><T k="learn.title" tag="h1" /><T k="learn.lead" tag="p" class="mm-hero-lead" />
-   <div class="mm-hero-actions"><a class="btn pri mm-hero-button" href="/apply" data-event="class_apply_home"><T k="learn.apply" /><LearningIcon name="arrow" size={20} /></a>
-   <a class="mm-text-link mm-browse" href="#courses"><T k="learn.browse" /><LearningIcon name="down" size={18} /></a></div>
-   <p class="mm-hero-helper"><T k="redesign.reply" /><span class="helper-divider" aria-hidden="true">·</span><T k="redesign.private" /></p>
+<Base title={t('infoHub.headline')} description={t('infoHub.lead')} active="home">
+  <script slot="head" is:inline>
+    if (['#courses', '#teachers', '#enrollment'].includes(location.hash)) location.replace('/courses' + location.search + location.hash);
+  </script>
+  <div class="hub">
+    {latest && (
+      <section class="latest" aria-labelledby="latest-news-title">
+        <div class="frame latest-inner">
+          <T k="news.latest" tag="h2" id="latest-news-title" />
+          <div class="latest-story">
+            <div class="latest-meta">
+              <T k={'news.' + latest.entry.status} />
+              <span><T k="news.announced" /> <time datetime={latest.entry.announced}>{latest.entry.announced}</time></span>
+            </div>
+            <a class="latest-link" href={'/news/' + latest.slug}><LocalizedText value={latest.entry.headline} /></a>
+          </div>
+          <a class="latest-all" href="/news"><T k="news.all" /> <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    )}
+    <section class="opening">
+      <div class="frame opening-grid">
+        <div>
+          <T k="infoHub.headline" tag="h1" />
+          <T k="infoHub.lead" tag="p" class="intro" />
+          <div class="finder" hidden>
+            <label for="find-guide" class="visually-hidden"><T k="infoHub.search" /></label>
+            <div class="searchbox"><Icon name="search" size={21} />
+              <input type="search" id="find-guide" placeholder={t('infoHub.placeholder')} data-i18n-ph="infoHub.placeholder" aria-controls="guide-results" autocomplete="off" />
+            </div>
+            <div id="guide-results" hidden>
+              {entries.map(item => <a href={item.href} data-terms={[item.href.slice(8), ...Object.values(item.title)].join(' ')}><LocalizedText value={item.title} /></a>)}
+              <T k="infoHub.empty" tag="p" id="no-guides" />
+            </div>
+          </div>
+        </div>
+        <div class="question-box">
+          <T k="infoHub.questions" tag="h2" />
+          {questions.map(q => <a href={q.href}><Icon name={q.icon} size={20} /><T k={q.key} /><span class="arrow" aria-hidden="true">↗</span></a>)}
+        </div>
+      </div>
+    </section>
+    <section class="frame section">
+      <div class="section-head"><T k="infoHub.topics" tag="h2" /><a href="/guides"><T k="infoHub.allGuides" /> →</a></div>
+      <div class="topics">{guideCategories.map(c => <a class="topic" href={c.href}>
+        <div class="topic-icon"><Icon name={c.icon} size={24} /></div>
+        <LocalizedText value={c.title} tag="h3"/><LocalizedText value={c.focus[0]} tag="p"/>
+      </a>)}</div>
+    </section>
+    {published.length > 0 && <section class="frame section">
+      <div class="section-head"><T k="infoHub.articles" tag="h2"/><a href="/blog"><T k="redesign.blogAll" /> →</a></div>
+      <div class="stories">{published.slice(0,3).map(post => <PostCard post={post} variant="home" headingLevel={3} showDetails={false}/>)}</div>
+    </section>}
   </div>
-  <HeroGallery />
- </div></section>
- <div class="mm-home-surface">
- <CourseCarousel />
- <Teachers />
- <EnrollmentSteps />
- <LearningFaq />
- <ConsultationCta />
- <section class="wrap mm-blog" data-mm-reveal><div class="mm-blog-heading"><T k="learn.blog" tag="h2" /><a class="mm-text-link" href="/blog"><T k="redesign.blogAll" /><LearningIcon name="arrow" size={20} /></a></div>
-  <div class="mm-blog-list">{posts.map((post,i) => <a href={`/blog/${post.slug}`}>
-   {post.cover ? <div class="mm-blog-photo"><img src={post.cover} alt="" loading="lazy" decoding="async" width="1200" height="800" /></div> : <LearningPhoto scene={i === 0 ? 'conversation' : 'enrollment'} />}
-   <div class="mm-blog-caption"><span lang={post.lang}>{post.headline}</span><LearningIcon name="arrow" /></div>
-  </a>)}</div>
- </section>
- </div>
-</div>
 </Base>
+<script>
+  const input = document.querySelector<HTMLInputElement>('#find-guide')!;
+  const results = document.getElementById('guide-results')!;
+  const empty = document.getElementById('no-guides')!;
+  const links = [...results.querySelectorAll<HTMLAnchorElement>('[data-terms]')];
+  const normalize = (text:string) => text.normalize('NFKC').toLowerCase().replace(/[-–]/g, ' ');
+  const update = () => {
+    const words = normalize(input.value).trim().split(/\s+/).filter(Boolean);
+    results.hidden = !words.length;
+    if (!words.length) return;
+    let matches = 0;
+    for (const link of links) {
+      const text = normalize(link.dataset.terms!);
+      link.hidden = !words.every(word => text.includes(word));
+      if (!link.hidden) matches++;
+    }
+    empty.hidden = matches > 0;
+  };
+  const finder = document.querySelector<HTMLElement>('.finder')!;
+  finder.hidden = false;
+  finder.addEventListener('focusout', event => {
+    if (!finder.contains(event.relatedTarget as Node | null)) results.hidden = true;
+  });
+  input.addEventListener('focus', update);
+  input.addEventListener('input',update);
+  input.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { input.value = ''; update(); }
+    if (event.key === 'ArrowDown' && !results.hidden) { event.preventDefault(); links.find(a => !a.hidden)?.focus(); }
+  });
+</script>
+<style>
+  .hub {background:#fffcf7;color:#302a25;padding-bottom:48px}
+  .hub [hidden]{display:none!important}
+  .frame {max-width:1160px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+  .latest {background:#fffaf3;border-bottom:1px solid #ded1c2}
+  .latest-inner {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:24px;padding-block:17px}
+  .latest :global(h2) {margin:0;color:#874020;font-size:1rem}
+  .latest-story {border-inline-start:1px solid #d9c8b6;padding-inline-start:20px}
+  .latest-meta {display:flex;flex-wrap:wrap;gap:2px 14px;color:#65554a;font-size:.8rem}
+  .latest-link {display:inline-block;font-weight:700;line-height:1.55}
+  .latest-all {font-size:.9rem;font-weight:650;color:#874020}
+  .latest a:hover,.latest a:focus-visible {text-decoration:underline;text-underline-offset:.2em}
+  @media(max-width:650px){
+    .latest-inner {grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;padding-block:12px}
+    .latest-all {grid-column:2;grid-row:1}
+    .latest-story {grid-column:1/-1;grid-row:2;border:0;padding:0}
+  }
+  .opening {background:#f1e9dc;border-bottom:1px solid #ddd1c1}
+  .opening-grid {display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(30px,6vw,84px);padding-block:clamp(38px,6vw,78px)}
+  .opening :global(h1) {font-size:clamp(2.25rem,4.8vw,4.4rem);line-height:1.09;letter-spacing:-.045em;text-wrap:balance;margin:0}
+  .opening :global(.intro) {font-size:1.08rem;margin:16px 0 22px;color:#5d5148;max-width:53ch}
+  .question-box {background:#fffaf2;border:1px solid #d9c8b6;border-radius:17px;padding:clamp(18px,2.6vw,32px)}
+  .question-box :global(h2){font-size:1.25rem;margin:0 0 12px}
+  .question-box a{display:grid;grid-template-columns:22px 1fr 16px;align-items:center;gap:12px;padding:13px 0;border-top:1px solid #e6d9ca;font-size:1rem;font-weight:600}
+  .question-box :global(svg),.arrow,.section-head a{color:#934426}
+  .question-box a:hover,.section-head a:hover {text-decoration:underline}
+  .finder{position:relative}
+  .searchbox{display:flex;align-items:center;gap:12px;padding:2px 15px;background:white;border:1px solid #ae9884;border-radius:9px;color:#874020}
+  .searchbox input{min-width:0;width:100%;font:inherit;font-size:16px;color:#302a25;padding:13px 0;background:transparent;border:0}
+  .searchbox:focus-within{outline:2px solid #994926}
+  #guide-results{position:absolute;z-index:3;top:calc(100% + 5px);width:100%;max-height:310px;overflow:auto;overscroll-behavior:contain;padding:6px;background:#fff;border:1px solid #d6c7b8;border-radius:9px;box-shadow:0 9px 22px #41281018}
+  #guide-results a,#guide-results :global(p){display:block;padding:9px 12px;font-size:.94rem}
+  #guide-results a:hover,#guide-results a:focus-visible{background:#f8efe6}
+  .section{padding-top:clamp(32px,4vw,55px)}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:16px}
+  .section-head :global(h2){font-size:clamp(1.35rem,2.4vw,2rem);margin:0}
+  .section-head a{font-weight:650}
+  .topics,.stories{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .stories{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .topic{padding:20px;border:1px solid #ded1c2;border-radius:12px;background:white}
+  .topic:hover,.topic:focus-visible{border-color:#a25c3e}
+  .topic-icon{color:#934426;margin-bottom:10px}
+  .topic :global(h3){font-size:1.1rem;margin:0 0 6px}
+  .topic :global(p){font-size:.94rem;color:#65574d;margin:0}
+  :global(.lang-my) .opening :global(h1){line-height:1.6;letter-spacing:normal}
+  @media(max-width:760px){.opening-grid{grid-template-columns:1fr;gap:20px}.topics{grid-template-columns:repeat(2,minmax(0,1fr))}.stories{grid-template-columns:1fr}.topic{padding:14px}.section-head{flex-wrap:wrap}}
+</style>

@@ -1,0 +1,75 @@
+{
+  "title": "Seoul 120 English text service",
+  "status": "notice",
+  "announced": "2026-11-02",
+  "draft": false,
+  "headline": {
+    "en": "You can now text Seoul’s 120 help centre in English",
+    "ko": "서울 120다산콜센터, 영어 문자 상담 시작",
+    "my": "ဆိုးလ်မြို့ 120 Dasan Call Center ကို အင်္ဂလိပ်လို စာတိုပို့မေးနိုင်ပြီ"
+  },
+  "summary": {
+    "en": "Seoul’s Dasan Call Center now answers English text messages about city services, including public transport and water bills. The number for texts is 02-120.",
+    "ko": "서울 120다산콜센터가 대중교통, 수도요금 등 서울 생활에 관한 질문을 영어 문자로 받습니다. 문자를 보낼 번호는 02-120입니다.",
+    "my": "ဆိုးလ်မြို့မှာ ဘတ်စ်ကားစီးတာ၊ ရေဖိုးဆောင်တာလို နေ့စဉ်ကိစ္စတွေအကြောင်း သိချင်ရင် 02-120 ကို အင်္ဂလိပ်လို စာတိုပို့ပြီး မေးနိုင်ပါပြီ။ တနင်္လာနေ့ကနေ သောကြာနေ့အထိ မနက် ၉ နာရီကနေ ညနေ ၆ နာရီအတွင်း ဖြေကြားပေးပါတယ်။"
+  },
+  "audience": {
+    "en": "Seoul residents and visitors who prefer to ask questions in writing or find phone calls difficult.",
+    "ko": "전화 상담이 어렵거나 글로 질문하고 싶은 서울 거주자와 방문객에게 유용합니다.",
+    "my": "ဖုန်းနဲ့ ပြောရတာ အဆင်မပြေသူတွေ၊ စာနဲ့ မေးချင်သူတွေ အပါအဝင် ဆိုးလ်မှာ နေထိုင်သူတွေနဲ့ ခရီးသွားတွေအတွက် အသုံးဝင်ပါတယ်။"
+  },
+  "action": {
+    "en": "Save 02-120 in your contacts. If you need help with a water bill, you could ask “Where can I get an English explanation of my water bill?”",
+    "ko": "연락처에 02-120을 저장해 두세요. 수도요금 고지서를 이해하기 어렵다면 “Where can I get an English explanation of my water bill?”이라고 문의할 수 있습니다.",
+    "my": "02-120 ကို ဖုန်းထဲမှာ သိမ်းထားပါ။ ရေဖိုးငွေတောင်းခံလွှာကို အင်္ဂလိပ်လို ရှင်းပြပေးနိုင်မယ့် နေရာကို သိချင်ရင် “Where can I get an English explanation of my water bill?” လို့ စာတိုပို့မေးနိုင်ပါတယ်။"
+  },
+  "source": "https://global.seoul.go.kr/hmpg/sinf/snew/pres/bordContDetail.do?bbs_no=10&pst_no=5EF41E0C15C6016EE063C0A8A0226BCD",
+  "guide": "/guides/life-admin",
+  "effective": "2026-11-03",
+  "sourceAgency": "서울특별시 · 120다산콜재단",
+  "sourceTitle": "전화에 이어 문자까지…120다산콜재단, 외국인 상담 서비스 확대",
+  "sections": [
+    {
+      "title": {
+        "ko": "어떤 질문을 보낼 수 있나요?",
+        "my": "ဘယ်လိုကိစ္စတွေ မေးလို့ရသလဲ",
+        "en": "What can I ask about?"
+      },
+      "body": {
+        "ko": "서울시 교통이나 수도 관련 업무처럼 어느 부서에 문의해야 할지 모를 때 120다산콜센터로 영어 문자를 보낼 수 있습니다. 서울시는 11월 3일 오전 9시부터 기존 전화 상담에 문자 상담을 추가했습니다.\n\n상담원에게 주소나 정류장 이름을 소리 내어 설명하기 어려울 때 휴대전화에 적힌 지명을 그대로 보낼 수 있습니다.",
+        "my": "ဘတ်စ်ကားလမ်းကြောင်း ပြောင်းသွားတာ၊ ရေဖိုးငွေတောင်းခံလွှာကို နားမလည်တာမျိုးဆိုရင် သက်ဆိုင်ရာဌာနကို ကိုယ်တိုင်လိုက်ရှာစရာမလိုဘဲ 120 다산콜센터 ကို မေးနိုင်ပါတယ်။ အရင်က အင်္ဂလိပ်လို ဖုန်းဆက်မေးနိုင်ခဲ့ပြီး ၂၀၂၆ ခုနှစ် နိုဝင်ဘာ ၃ ရက်မှာ စာတိုနဲ့ပါ လက်ခံဖြေကြားပေးတဲ့ ဝန်ဆောင်မှုကို စတင်ခဲ့ပါတယ်။\n\nကိုရီးယားလို လမ်းနာမည်၊ မှတ်တိုင်နာမည်တွေကို အသံထွက်ပြောရခက်ရင် ဖုန်းထဲက နေရာနာမည်ကို စာတိုထဲ တိုက်ရိုက်ကူးထည့်ပြီး မေးနိုင်ပါတယ်။",
+        "en": "Seoul added English texting on November 3. You can ask about transport or water services without first identifying the city department responsible. Texting is particularly useful when you want to copy a stop name instead of pronouncing it on a call."
+      }
+    },
+    {
+      "title": {
+        "ko": "문자 보내는 방법과 요금",
+        "my": "စာတို ဘယ်လိုပို့ရမလဲ၊ အခကြေးငွေ ရှိသလား",
+        "en": "How to send a text and what it costs"
+      },
+      "body": {
+        "ko": "휴대전화 문자 앱에서 받는 사람을 02-120으로 설정합니다. 평일 오전 9시부터 오후 6시까지 영어로 문의할 수 있습니다. 따로 상담료를 내지 않으며, 문자 발송 비용은 가입한 통신 요금제에 따라 달라집니다.\n\n예를 들어 분실물을 문의할 때는 “I left a bag on bus 143. Where can I ask about lost property?”처럼 버스 번호와 질문을 적으면 됩니다.",
+        "my": "ဖုန်းမှာ စာတိုပို့တဲ့အက်ပ်ကို ဖွင့်ပြီး လက်ခံသူနေရာမှာ 02-120 လို့ ရိုက်ထည့်ပါ။ မေးမြန်းခ သီးသန့်ပေးစရာ မလိုပါဘူး။ ကိုယ်သုံးတဲ့ ဖုန်းပက်ကေ့ချ်အလိုက် စာတိုပို့ခတော့ ကျနိုင်ပါတယ်။\n\nဥပမာ ဘတ်စ်ကားပေါ်မှာ အိတ်ကျန်ခဲ့ရင် “I left a bag on bus 143. Where can I ask about lost property?” လို့ ရေးနိုင်ပါတယ်။ 143 နေရာမှာ ကိုယ်စီးခဲ့တဲ့ ကားလိုင်းနံပါတ်ကို ထည့်ပါ။",
+        "en": "In your phone’s messages app, enter 02-120. English texts are handled on weekdays from 9 am to 6 pm. There is no separate consultation fee. Your usual SMS charges may apply.\n\nFor example, you could write “I left a bag on bus 143. Where can I ask about lost property?” Substitute your own route number."
+      }
+    },
+    {
+      "title": {
+        "ko": "전화로 상담을 받으려면",
+        "my": "ဖုန်းဆက်မေးရင် ဘယ်ဘာသာစကားတွေ ရွေးနိုင်သလဲ",
+        "en": "Language options by phone"
+      },
+      "body": {
+        "ko": "02-120으로 전화한 뒤 9번을 누르면 영어, 중국어, 일본어, 베트남어, 몽골어 전화 상담을 선택할 수 있습니다. 문자 상담은 영어로 진행됩니다. 재단은 외국어 안내를 블로그와 인스타그램에도 늘릴 계획이라고 밝혔습니다.",
+        "my": "02-120 ကို ဖုန်းဆက်ပြီး 9 ကို နှိပ်ရင် အင်္ဂလိပ်၊ တရုတ်၊ ဂျပန်၊ ဗီယက်နမ်နဲ့ မွန်ဂိုလီးယား ဘာသာစကား ၅ မျိုးထဲက တစ်မျိုးကို ရွေးနိုင်ပါတယ်။ ထုတ်ပြန်ချက်မှာ ဖော်ပြထားတဲ့ ဖုန်းဝန်ဆောင်မှု ဘာသာစကားစာရင်းထဲမှာ မြန်မာဘာသာ မပါသေးပါဘူး။ စာတိုနဲ့မေးရင်တော့ အင်္ဂလိပ်လိုပဲ ဖြေကြားပေးပါတယ်။\n\nဆိုးလ်မြို့ရဲ့ မူဝါဒတွေနဲ့ နေ့စဉ်ဘဝအတွက် အသုံးဝင်တဲ့ အချက်အလက်တွေကို ဘလော့ဂ်နဲ့ Instagram မှာလည်း ဘာသာစကားမျိုးစုံနဲ့ ပိုမိုဖော်ပြသွားမယ်လို့ 120 Dasan Call Center က အသိပေးထားပါတယ်။",
+        "en": "Call 02-120 and press 9 for English, Chinese, Japanese, Vietnamese or Mongolian. Burmese is absent from the announced phone options. Text support is in English. The foundation also plans more multilingual information on its blog and Instagram."
+      }
+    }
+  ],
+  "references": [
+    {
+      "label": "Seoul Metropolitan Government · English messaging service",
+      "url": "https://english.seoul.go.kr/seouls-120-dasan-call-center-expands-multilingual-support-with-new-english-text-messaging/"
+    }
+  ]
+}

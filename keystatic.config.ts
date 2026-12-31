@@ -1,3 +1,4 @@
+import { roadieCategories } from './src/data/roadie-categories';
 import { config, fields, collection, singleton } from '@keystatic/core';
 import { myanmarCopyNavigation, myanmarCopySingletons } from './src/i18n/keystatic-copy';
 
@@ -317,11 +318,56 @@ export default config({
     brand: { name: 'MyanMate' },
     navigation: {
       '미얀마어 문구 검수': myanmarCopyNavigation,
-      '블로그 · 후기 · 정보 콘텐츠': ['posts', 'reviews', 'guides', 'guideInformation'],
+      '블로그 · 후기 · 정보 콘텐츠': ['news', 'posts', 'reviews', 'guides', 'guideInformation'],
+      '로디 서비스 메뉴': ['roadieMenu'],
       '기존 서비스 콘텐츠': ['partTimeJobServiceOffer', 'careerServiceOffer', 'interviewServiceOffer', 'portfolioServiceOffer', 'housingServiceOffer'],
     },
   },
   collections: {
+    news: collection({
+      label: 'News · Korea Updates',
+      path: 'src/content/news/*',
+      slugField: 'title',
+      format: { data: 'json' },
+      columns: ['title', 'status', 'announced', 'draft'],
+      schema: {
+        title: fields.slug({ name: { label: 'Internal title and URL' } }),
+        headline: localizedText('Public headline'),
+        status: fields.select({
+          label: 'Type of announcement',
+          options: [
+            { value: 'notice', label: 'Public notice' },
+            { value: 'proposal', label: 'Proposal' },
+            { value: 'adopted', label: 'Confirmed change' },
+          ],
+          defaultValue: 'notice',
+        }),
+        announced: fields.date({ label: 'Official announcement date', validation: { isRequired: true } }),
+        effective: fields.date({ label: 'Effective from (if confirmed)' }),
+        summary: localizedText('News list summary and article introduction', true),
+        sections: fields.array(fields.object({
+          title: localizedText('Section heading'),
+          body: localizedText('Article text (leave a blank line between paragraphs)', true),
+        }), {
+          label: 'Full story · 본문',
+          itemLabel: item => item.fields.title.fields.ko.value || item.fields.title.fields.en.value,
+        }),
+        audience: localizedText('Who it affects', true),
+        action: localizedText('What the reader can do', true),
+        sourceAgency: fields.text({ label: 'Issuing organization in Korean' }),
+        sourceTitle: fields.text({ label: 'Original Korean notice title' }),
+        source: fields.url({ label: 'Direct link to official notice', validation: { isRequired: true } }),
+        references: fields.array(fields.object({
+          label: fields.text({ label: 'Document title', validation: { isRequired: true } }),
+          url: fields.url({ label: 'Official URL', validation: { isRequired: true } }),
+        }), { label: 'Supporting sources', itemLabel: item => item.fields.label.value }),
+        guide: fields.text({
+          label: 'Related MyanMate guide path (optional)',
+          validation: { pattern: { regex: /^\/guides\/[a-z0-9-]+$/, message: 'Use a guide path such as /guides/visa.' } },
+        }),
+        draft: fields.checkbox({ label: 'Draft (hide from the news section)', defaultValue: true }),
+      },
+    }),
     guides: collection({
       label: 'Guide Articles · Visa / Study',
       slugField: 'title',
@@ -493,6 +539,32 @@ export default config({
   },
   singletons: {
     ...myanmarCopySingletons,
+    roadieMenu: singleton({
+      label: 'Roadie service menu',
+      path: 'src/content/roadie-menu',
+      format: { data: 'json' },
+      previewUrl: '/services',
+      schema: {
+        items: fields.array(fields.object({
+          category: fields.select({
+            label: 'Category',
+            options: roadieCategories.map(({ id, label }) => ({ value: id, label })),
+            defaultValue: 'embassy',
+          }),
+          id: fields.text({ label: 'Permanent link ID', validation: { isRequired: true, pattern: { regex: /^[a-z][a-z0-9_-]*$/, message: 'Use lowercase letters, numbers, hyphens or underscores.' } } }),
+          badge: fields.select({
+            label: 'Service badge',
+            defaultValue: 'none',
+            options: [
+              { value: 'none', label: 'None' }, { value: 'popular', label: 'Popular' },
+              { value: 'fast', label: 'Fast Slot' }, { value: 'group', label: '1:1 · Small Group' },
+            ],
+          }),
+          title: localizedText('Service name'),
+          description: localizedText('Description', true),
+        }), { label: 'Services', itemLabel: props => props.fields.title.fields.en.value || 'Service' }),
+      },
+    }),
     partTimeJobServiceOffer: singleton({
       label: 'Service · Part-time job support',
       path: 'src/content/service-offers/part-time-job',

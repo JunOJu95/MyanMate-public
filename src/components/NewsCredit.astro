@@ -1,0 +1,15 @@
+---
+import T from './T.astro';
+
+interface Props {
+  entry: { source: string; sourceAgency?: string };
+}
+const { entry } = Astro.props;
+---
+<span class="news-credit">
+  <T k="news.credit" />
+  <a href={entry.source}>
+    {entry.sourceAgency ? <span lang="ko">{entry.sourceAgency}</span> : new URL(entry.source).hostname}
+    <span aria-hidden="true">↗</span>
+  </a>
+</span>

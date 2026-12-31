@@ -8,11 +8,12 @@ interface Props {
 }
 const { active } = Astro.props;
 
+const section = active === 'courses' ? 'services' : active;
 const links = [
-  { key: 'redesign.navCourses', href: '/#courses', id: 'courses' },
-  { key: 'redesign.navTeachers', href: '/#teachers', id: 'teachers' },
-  { key: 'redesign.navEnrollment', href: '/#enrollment', id: 'enrollment' },
+  { key: 'infoHub.nav', href: '/guides', id: 'guides' },
+  { key: 'news.nav', href: '/news', id: 'news' },
   ...(SHOW_BLOG_IN_NAV ? [{ key: 'nav.blog', href: '/blog', id: 'blog' }] : []),
+  { key: 'nav.services', href: '/services', id: 'services' },
 ];
 ---
 <header class="bar">
@@ -26,11 +27,11 @@ const links = [
     <div class="grow"></div>
     <nav class="nav-links" aria-label={t('ui.nav.primary', defaultLang)} data-i18n-aria="ui.nav.primary">
       {links.map((l) => (
-        <a class:list={['nl', { active: active === l.id }]} href={l.href} data-i18n={l.key}>{t(l.key, defaultLang)}</a>
+        <a class:list={['nl', { active: section === l.id }]} href={l.href} data-i18n={l.key}>{t(l.key, defaultLang)}</a>
       ))}
     </nav>
     <LangToggle />
-    <a class="btn pri header-apply" href="/apply"><span data-i18n="learn.apply">{t('learn.apply', defaultLang)}</span></a>
+    {active === 'courses' && <a class="btn pri header-apply" href="/apply"><span data-i18n="learn.apply">{t('learn.apply', defaultLang)}</span></a>}
     <button
       class="ham"
       type="button"
@@ -45,8 +46,8 @@ const links = [
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label={t('ui.nav.mobile', defaultLang)} data-i18n-aria="ui.nav.mobile">
     {links.map((l) => (
-      <a class:list={['nl', { active: active === l.id }]} href={l.href} data-i18n={l.key}>{t(l.key, defaultLang)}</a>
+      <a class:list={['nl', { active: section === l.id }]} href={l.href} data-i18n={l.key}>{t(l.key, defaultLang)}</a>
     ))}
-    <a class="btn pri" href="/apply"><span data-i18n="learn.apply">{t('learn.apply', defaultLang)}</span></a>
+    {active === 'courses' && <a class="btn pri" href="/apply" ><span data-i18n="learn.apply">{t('learn.apply', defaultLang)}</span></a>}
   </nav>
 </header>

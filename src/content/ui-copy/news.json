@@ -1,0 +1,80 @@
+{
+  "translations": {
+    "news.nav": {
+      "value": "သတင်းများ",
+      "reviewed": false
+    },
+    "news.title": {
+      "value": "ကိုရီးယားသတင်းများ",
+      "reviewed": false
+    },
+    "news.lead": {
+      "value": "ကိုရီးယားမှာ နေထိုင်တဲ့ နိုင်ငံခြားသားတွေ သိထားသင့်တဲ့ သတင်းနဲ့ စည်းမျဉ်းအပြောင်းအလဲတွေကို စုစည်းထားပါတယ်။ ဘယ်သူတွေနဲ့ သက်ဆိုင်သလဲ၊ ဘယ်အချိန်မှာ စတင်သက်ရောက်သလဲဆိုတာ ဖတ်ရှုပြီး မူရင်းထုတ်ပြန်ချက်ကိုလည်း ကြည့်နိုင်ပါတယ်။",
+      "reviewed": false
+    },
+    "news.empty": {
+      "value": "သတင်းအသစ်တွေ တင်တဲ့အခါ ဒီနေရာမှာ ဖတ်ရှုနိုင်ပါမယ်။",
+      "reviewed": false
+    },
+    "news.notice": {
+      "value": "အသိပေးကြေညာချက်",
+      "reviewed": false
+    },
+    "news.adopted": {
+      "value": "အတည်ပြုပြီး",
+      "reviewed": false
+    },
+    "news.proposal": {
+      "value": "ဆွေးနွေးဆဲ",
+      "reviewed": false
+    },
+    "news.announced": {
+      "value": "ထုတ်ပြန်ရက်",
+      "reviewed": false
+    },
+    "news.effective": {
+      "value": "စတင်သက်ရောက်သည့်ရက်",
+      "reviewed": false
+    },
+    "news.change": {
+      "value": "ဘာပြောင်းလဲသလဲ",
+      "reviewed": false
+    },
+    "news.audience": {
+      "value": "ဘယ်သူတွေနဲ့ သက်ဆိုင်သလဲ",
+      "reviewed": false
+    },
+    "news.action": {
+      "value": "ဘာတွေ လုပ်ဆောင်နိုင်သလဲ",
+      "reviewed": false
+    },
+    "news.source": {
+      "value": "မူရင်းကြေညာချက် ဖတ်ရန်",
+      "reviewed": false
+    },
+    "news.guide": {
+      "value": "ဆက်စပ်လမ်းညွှန် ဖတ်ရန်",
+      "reviewed": false
+    },
+    "news.latest": {
+      "value": "နောက်ဆုံးရသတင်း",
+      "reviewed": false
+    },
+    "news.all": {
+      "value": "သတင်းအားလုံး",
+      "reviewed": false
+    },
+    "news.read": {
+      "value": "သတင်းအပြည့်အစုံ ဖတ်ရန်",
+      "reviewed": false
+    },
+    "news.credit": {
+      "value": "သတင်းရင်းမြစ်",
+      "reviewed": false
+    },
+    "news.originals": {
+      "value": "မူရင်းထုတ်ပြန်ချက်နှင့် ကိုးကားချက်များ",
+      "reviewed": false
+    }
+  }
+}

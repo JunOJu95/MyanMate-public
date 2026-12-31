@@ -339,6 +339,62 @@
     "content.disclaimer.study": {
       "value": "ဤအချက်အလက်သည် ယေဘုယျ ပညာသင်အချက်အလက်ဖြစ်ပါသည်။ စာမေးပွဲနေ့၊ Fee၊ Score rule နှင့် ကျောင်းလိုအပ်ချက်များ ပြောင်းနိုင်သောကြောင့် လုပ်ဆောင်မီ တရားဝင် TOPIK site၊ စာမေးပွဲစင်တာ၊ ကျောင်း သို့မဟုတ် Scholarship notice တွင် ပြန်စစ်ပါ။",
       "reviewed": false
+    },
+    "infoHub.nav": {
+      "value": "လမ်းညွှန်များ",
+      "reviewed": false
+    },
+    "infoHub.headline": {
+      "value": "ကိုရီးယားမှာ နေထိုင်သူများအတွက် လမ်းညွှန်",
+      "reviewed": false
+    },
+    "infoHub.lead": {
+      "value": "ဗီဇာ၊ အိမ်ငှားခြင်း၊ အလုပ်အကိုင်နဲ့ ပညာရေးအကြောင်း သိချင်တာတွေကို မြန်မာ၊ ကိုရီးယား၊ အင်္ဂလိပ် သုံးဘာသာနဲ့ ရှာဖတ်နိုင်ပါတယ်။",
+      "reviewed": false
+    },
+    "infoHub.search": {
+      "value": "လမ်းညွှန် ရှာရန်",
+      "reviewed": false
+    },
+    "infoHub.placeholder": {
+      "value": "ဥပမာ - အိမ်ရာ၊ TOPIK၊ D-2",
+      "reviewed": false
+    },
+    "infoHub.empty": {
+      "value": "ကိုက်ညီတဲ့ လမ်းညွှန် မတွေ့ပါ။ တခြားစကားလုံးနဲ့ ထပ်ရှာကြည့်ပါ။ အောက်မှာလည်း ခေါင်းစဉ်အလိုက် ရွေးဖတ်နိုင်ပါတယ်။",
+      "reviewed": false
+    },
+    "infoHub.questions": {
+      "value": "ဘယ်ကနေ စဖတ်ရမလဲ",
+      "reviewed": false
+    },
+    "infoHub.rent": {
+      "value": "အိမ်မငှားခင် ဘာတွေ စစ်ဆေးသင့်လဲ",
+      "reviewed": false
+    },
+    "infoHub.exam": {
+      "value": "TOPIK နဲ့ KIIP ဘယ်ဟာကို ရွေးသင့်လဲ",
+      "reviewed": false
+    },
+    "infoHub.resume": {
+      "value": "ကိုရီးယားမှာ အလုပ်လျှောက်ဖို့ ကိုယ်ရေးရာဇဝင် ဘယ်လိုရေးရမလဲ",
+      "reviewed": false
+    },
+    "infoHub.topics": {
+      "value": "ခေါင်းစဉ်အလိုက် ရွေးဖတ်ရန်",
+      "reviewed": false
+    },
+    "infoHub.articles": {
+      "value": "MyanMate ဘလော့ဂ်မှ ဖတ်စရာများ",
+      "reviewed": false
+    },
+    "infoHub.allGuides": {
+      "value": "လမ်းညွှန်အားလုံး",
+      "reviewed": false
+    },
+    "infoHub.relatedHelp": {
+      "value": "ဒီကိစ္စအတွက် အကူအညီ လိုပါသလား",
+      "reviewed": false
     }
   }
 }

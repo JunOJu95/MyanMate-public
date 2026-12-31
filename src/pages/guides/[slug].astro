@@ -1,4 +1,5 @@
 ---
+import RelatedRoadieService from '../../components/RelatedRoadieService.astro';
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import T from '../../components/T.astro';
@@ -17,6 +18,12 @@ export async function getStaticPaths() {
 
 const { guide, all } = Astro.props as { guide: Guide; all: Guide[] };
 const isVisa = guide.category === 'visa';
+const studyServices: Record<string, string> = {
+  'kiip-exam': 'kiip', 'topik-exam': 'topik', 'topik-i': 'topik1_class',
+  'topik-ii': 'topik2_class', 'topik-vs-kiip': 'korean',
+  'how-to-choose-korean-university': 'university',
+  'gks-scholarship': 'university', 'korea-scholarship-types': 'university',
+};
 const relatedPriority: Record<string, string[]> = {
   'd10-jobseeking': ['e7-employment'],
   'e9-employment': ['e7-employment'],
@@ -283,6 +290,8 @@ const guideDetailLinks = guideDetailLinksBySlug[guide.slug] ?? [];
         ))}
 
         <Disclaimer k={disclaimerKey} class="mt-12" />
+
+        <RelatedRoadieService id={isVisa ? 'visa' : studyServices[guide.slug]} />
 
         {related.length > 0 && (
           <section class="sec">
