@@ -1,0 +1,83 @@
+{
+  "title": "January 2027 long-term care premiums",
+  "headline": {
+    "en": "January insurance bills — what the ₩167,030 figure means for foreign residents",
+    "ko": "1월 장기요양보험료율 인상, 외국인 지역가입자 평균 16만 7,030원의 의미",
+    "my": "ဇန်နဝါရီလ အာမခံကြေးစာရင်းမှာ ဝမ် ၁၆၇,၀၃၀ ဆိုတာ ဘယ်သူတွေအတွက်လဲ"
+  },
+  "status": "adopted",
+  "announced": "2026-12-29",
+  "effective": "2027-01-01",
+  "draft": false,
+  "guide": "/guides/healthcare",
+  "summary": {
+    "en": "Korea’s long-term care insurance rate rose on January 1, 2027. The National Health Insurance Service (NHIS) lists ₩167,030 as the combined monthly average for foreign residents insured through the regional system. Your own bill can differ.",
+    "ko": "2027년 1월 1일부터 장기요양보험료율이 올랐습니다. 국민건강보험공단이 안내한 16만 7,030원은 외국인 지역가입자의 건강보험료와 장기요양보험료를 합한 월평균 금액입니다. 개인별 고지액은 다를 수 있습니다.",
+    "my": "၂၀၂၇ ခုနှစ် ဇန်နဝါရီ ၁ ရက်ကစပြီး ကိုရီးယားမှာ ရေရှည်စောင့်ရှောက်မှု အာမခံကြေးနှုန်း တိုးလာပါတယ်။ အမျိုးသားကျန်းမာရေးအာမခံအဖွဲ့ (NHIS) က ဖော်ပြထားတဲ့ ဝမ် ၁၆၇,၀၃၀ ဟာ ဒေသအလိုက် အာမခံဝင်ထားတဲ့ နိုင်ငံခြားသားတွေအတွက် ကျန်းမာရေးအာမခံကြေးနဲ့ ရေရှည်စောင့်ရှောက်မှု အာမခံကြေးနှစ်ခု ပေါင်းထားတဲ့ တစ်လပျမ်းမျှပမာဏပါ။ ကိုယ်တိုင်ပေးရမယ့်ငွေက ကွာနိုင်ပါတယ်။"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Which rate changed?",
+        "ko": "어떤 요율이 달라졌나요?",
+        "my": "ဘယ်အာမခံကြေးနှုန်း ပြောင်းသွားတာလဲ"
+      },
+      "body": {
+        "en": "The health insurance rate remains 7.19%. The long-term care rate rose from 0.9448% in 2026 to 0.9994% in 2027. Article 4 of the amended decree, promulgated on December 29, sets the rate. The supplementary provisions apply it starting with the January 2027 monthly premium.\n\nNHIS calculates the long-term care premium by multiplying the health insurance premium by 0.9994 divided by 7.19. Applying 0.9994% directly to the health insurance premium would give the wrong amount.",
+        "ko": "건강보험료율은 7.19%로 유지됩니다. 장기요양보험료율은 2026년 0.9448%에서 2027년 0.9994%로 올랐습니다. 12월 29일 공포된 시행령 제4조와 부칙에 따라 2027년 1월분 보험료부터 적용됩니다.\n\n공단 계산식은 건강보험료에 0.9994를 곱하고 7.19로 나누는 방식입니다. 건강보험료에 곧바로 0.9994%를 곱하면 금액이 달라집니다.",
+        "my": "ကျန်းမာရေးအာမခံကြေးနှုန်းက ၇.၁၉% အတိုင်း ဆက်ရှိပါတယ်။ ရေရှည်စောင့်ရှောက်မှု အာမခံကြေးနှုန်းကတော့ ၂၀၂၆ ခုနှစ်မှာ ၀.၉၄၄၈% ရှိရာကနေ ၂၀၂၇ ခုနှစ်မှာ ၀.၉၉၉၄% ဖြစ်လာပါတယ်။ ဒီဇင်ဘာ ၂၉ ရက်မှာ ထုတ်ပြန်ခဲ့တဲ့ သမ္မတအမိန့် ပုဒ်မ ၄ နဲ့ နောက်ဆက်တွဲ ပြဋ္ဌာန်းချက်တွေအရ ၂၀၂၇ ခုနှစ် ဇန်နဝါရီလအတွက် အာမခံကြေး တွက်ရာကစပြီး နှုန်းသစ်ကို သုံးပါတယ်။\n\nNHIS ရဲ့ တွက်နည်းအရ ကျန်းမာရေးအာမခံကြေးကို ၀.၉၉၉၄ နဲ့ မြှောက်ပြီး ၇.၁၉ နဲ့ ပြန်စားရပါတယ်။ ကျန်းမာရေးအာမခံကြေးရဲ့ ၀.၉၉၉၄ ရာခိုင်နှုန်းကိုပဲ တိုက်ရိုက်တွက်ရင် အဖြေမှားသွားပါမယ်။"
+      }
+    },
+    {
+      "title": {
+        "en": "How the two amounts add up",
+        "ko": "평균보험료를 두 항목으로 나눠 보면",
+        "my": "ဝမ် ၁၆၇,၀၃၀ ထဲမှာ ဘာတွေ ပါလဲ"
+      },
+      "body": {
+        "en": "The 2027 average consists of ₩146,650 for health insurance and ₩20,380 for long-term care. Together they come to ₩167,030. In 2026 the combined average was ₩158,630, a difference of ₩8,400 per month.\n\nThat ₩8,400 is the difference between two annual figures for the combined monthly average. It is not a flat surcharge or the increase in the long-term care portion alone.",
+        "ko": "공단이 공개한 2027년 평균보험료는 건강보험료 14만 6,650원과 장기요양보험료 2만 380원을 합한 16만 7,030원입니다. 2026년 월평균 15만 8,630원과 비교하면 8,400원 차이가 납니다.\n\n8,400원은 두 해의 월평균 합계 차이입니다. 모두에게 똑같이 추가되는 금액이나 장기요양보험료 한 항목의 인상액으로 해석하면 안 됩니다.",
+        "my": "၂၀၂၇ ခုနှစ်အတွက် ထုတ်ပြန်ထားတဲ့ ပျမ်းမျှပမာဏမှာ ကျန်းမာရေးအာမခံကြေး ဝမ် ၁၄၆,၆၅၀ နဲ့ ရေရှည်စောင့်ရှောက်မှု အာမခံကြေး ဝမ် ၂၀,၃၈၀ ပါပါတယ်။ နှစ်ခုပေါင်း ဝမ် ၁၆၇,၀၃၀ ပါ။ ၂၀၂၆ ခုနှစ် တစ်လပျမ်းမျှ ဝမ် ၁၅၈,၆၃၀ နဲ့ ယှဉ်ရင် ဝမ် ၈,၄၀၀ ကွာပါတယ်။\n\nဝမ် ၈,၄၀၀ ဆိုတာ ၂၀၂၆ နဲ့ ၂၀၂၇ ခုနှစ်အတွက် လစဉ်ပျမ်းမျှ စုစုပေါင်းပမာဏတွေကို နှိုင်းယှဉ်ထားတဲ့ ကွာဟချက်ပါ။ လူတိုင်း အဲဒီပမာဏအတိုင်း ထပ်ပေးရမယ်လို့ မဆိုလိုပါဘူး။ ရေရှည်စောင့်ရှောက်မှု အာမခံကြေးတစ်ခုတည်း တိုးလာတဲ့ငွေလည်း မဟုတ်ပါဘူး။"
+      }
+    },
+    {
+      "title": {
+        "en": "Where to look on a payslip or bill",
+        "ko": "급여명세서나 고지서에서 확인할 항목",
+        "my": "လစာဖြတ်ပိုင်းနဲ့ ငွေတောင်းခံလွှာမှာ ဘာကြည့်ရမလဲ"
+      },
+      "body": {
+        "en": "If you have workplace coverage (직장가입자), use your payslip to see your deductions. The regional average does not tell you what your employer will deduct.\n\nIf you have regional coverage (지역가입자), look at the month on your NHIS bill. Compare 건강보험료 and 장기요양보험료 separately against the preceding month to see which charge changed.",
+        "ko": "직장가입자는 급여명세서에서 실제 공제액을 확인하세요. 지역가입자 평균보험료만으로 월급에서 빠지는 금액을 알 수 없습니다.\n\n지역가입자는 공단 고지서에서 보험료가 부과된 달을 먼저 확인하세요. ‘건강보험료’와 ‘장기요양보험료’를 전월과 각각 비교하면 어느 항목이 달라졌는지 알 수 있습니다.",
+        "my": "အလုပ်ကတစ်ဆင့် အာမခံဝင်ထားသူ (직장가입자) ဆိုရင် လစာဖြတ်ပိုင်းမှာ တကယ်ဖြတ်ထားတဲ့ငွေကို ကြည့်ပါ။ ဒေသအလိုက် အာမခံဝင်သူတွေရဲ့ ပျမ်းမျှပမာဏနဲ့ ကိုယ့်လစာထဲက ဘယ်လောက်ဖြတ်မလဲဆိုတာ မသိနိုင်ပါဘူး။\n\nဒေသအလိုက် အာမခံဝင်ထားသူ (지역가입자) ဆိုရင် NHIS ငွေတောင်းခံလွှာမှာ ဘယ်လအတွက် ကောက်ခံတာလဲ အရင်ကြည့်ပါ။ “건강보험료” နဲ့ “장기요양보험료” ဆိုတဲ့ အကွက်နှစ်ခုကို အရင်လနဲ့ တစ်ခုချင်းစီ ယှဉ်ကြည့်ရင် ဘယ်အပိုင်းမှာ ပြောင်းသွားလဲ သိနိုင်ပါတယ်။"
+      }
+    }
+  ],
+  "audience": {
+    "en": "Foreign residents paying long-term care premiums and people comparing regional bills with deductions from wages.",
+    "ko": "장기요양보험료를 내는 외국인 주민과 지역보험료 고지액을 급여 공제액과 비교하고 있는 분을 위한 안내입니다.",
+    "my": "ရေရှည်စောင့်ရှောက်မှု အာမခံကြေး ပေးနေတဲ့ နိုင်ငံခြားသားတွေနဲ့ ဒေသအလိုက် ကောက်ခံတဲ့ငွေ၊ လစာထဲက ဖြတ်တဲ့ငွေတို့ကို နှိုင်းယှဉ်ကြည့်နေသူတွေအတွက်ပါ။"
+  },
+  "action": {
+    "en": "Check the coverage type and billing month first. If the amount is unclear, ask NHIS or your payroll team for a breakdown before using the published average to plan your budget.",
+    "ko": "가입 유형과 부과 월을 확인한 뒤 금액이 이해되지 않으면 국민건강보험공단이나 회사 급여 담당자에게 항목별 산출 내역을 문의하세요.",
+    "my": "ကိုယ်ဝင်ထားတဲ့ အာမခံအမျိုးအစားနဲ့ ငွေကောက်ခံတဲ့လကို အရင်စစ်ပါ။ ပမာဏကို နားမလည်သေးရင် NHIS ဒါမှမဟုတ် ကုမ္ပဏီက လစာတွက်ပေးတဲ့ တာဝန်ခံကို တစ်ခုချင်းစီ ဘယ်လိုတွက်ထားလဲ မေးကြည့်ပါ။"
+  },
+  "sourceAgency": "보건복지부",
+  "sourceTitle": "노인장기요양보험법 시행령 (대통령령 제37003호)",
+  "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=293457&efYd=20270101",
+  "references": [
+    {
+      "label": "국가법령정보센터 · 제4조 및 대통령령 제37003호 부칙 제1조·제2조",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=293457&efYd=20270101&chrClsCd=010202&ancYnChk=0"
+    },
+    {
+      "label": "국민건강보험공단 · 2027년도 보험료율 안내",
+      "url": "https://edi.nhis.or.kr/portal/images/popup/20261208_pop01longdesc.html"
+    },
+    {
+      "label": "법제처 · 노인장기요양보험법 시행령 개정 이유",
+      "url": "https://www.law.go.kr/lsRvsRsnListP.do?chrClsCd=010102&lsId=010526"
+    }
+  ]
+}

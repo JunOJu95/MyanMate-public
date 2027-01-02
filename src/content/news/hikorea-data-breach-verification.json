@@ -1,0 +1,86 @@
+{
+  "title": "Hi Korea data breach checks and immigration portal update",
+  "headline": {
+    "en": "Hi Korea data breach — how to check your own information safely",
+    "ko": "하이코리아 개인정보 유출, 내 정보 확인은 어떻게 하나요?",
+    "my": "Hi Korea က ကိုယ်ရေးအချက်အလက် ပေါက်ကြားမှုမှာ ကိုယ့်အချက်အလက် ပါမပါ ဘယ်လိုစစ်မလဲ"
+  },
+  "status": "notice",
+  "announced": "2026-12-30",
+  "draft": false,
+  "guide": "/guides/visa",
+  "summary": {
+    "en": "On December 30, the Justice Ministry announced plans to rebuild Korea’s immigration websites after a data breach. If you received a Hi Korea notification, Seoul Immigration has a separate process for checking exactly which details were involved.",
+    "ko": "법무부가 12월 30일 개인정보 유출 사고 이후 출입국·이민행정 홈페이지 재구축 계획을 발표했습니다. 하이코리아에서 유출 통지를 받았다면 서울출입국·외국인청이 안내한 절차로 본인의 세부 유출 항목을 확인할 수 있습니다.",
+    "my": "ကိုယ်ရေးအချက်အလက်တွေ ပေါက်ကြားခဲ့ပြီးနောက် လူဝင်မှုကြီးကြပ်ရေး ဝက်ဘ်ဆိုက်တွေကို ပြန်လည်တည်ဆောက်မယ့် အစီအစဉ်ကို ကိုရီးယား တရားရေးဝန်ကြီးဌာနက ဒီဇင်ဘာ ၃၀ ရက်မှာ ကြေညာခဲ့ပါတယ်။ Hi Korea ကနေ အချက်အလက် ပေါက်ကြားကြောင်း အကြောင်းကြားစာ ရထားရင် ကိုယ့်ရဲ့ ဘယ်အချက်အလက်တွေ ပါသွားလဲဆိုတာ ဆိုးလ်လူဝင်မှုကြီးကြပ်ရေးရုံးက သတ်မှတ်ထားတဲ့ နည်းလမ်းနဲ့ စစ်ဆေးနိုင်ပါတယ်။"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "What the figures mean",
+        "ko": "잠정 집계는 사람 수가 아닌 정보 건수입니다",
+        "my": "ထုတ်ပြန်ထားတဲ့ အရေအတွက်က ဘာကိုဆိုလိုတာလဲ"
+      },
+      "body": {
+        "en": "On December 29 the ministry estimated that about 398,000 records had been exposed, including 352,000 Visa Portal applications, 34,000 Hi Korea stay records and 12,000 K-ETA applications. These preliminary counts refer to records. They do not establish how many different people were affected.\n\nHi Korea identified passport number, nationality, date of birth, residence status and the expiry date of the permitted stay as affected fields. The specific details vary by person.",
+        "ko": "법무부는 12월 29일 비자포털 사증 신청정보 약 35만 2천 건, 하이코리아 체류정보 약 3만 4천 건, 전자여행허가(K-ETA) 신청정보 약 1만 2천 건 등 총 약 39만 8천 건이 유출된 것으로 추정했습니다. 중복을 제외한 피해 인원은 이 잠정 집계만으로 알 수 없습니다.\n\n하이코리아는 여권번호, 국적, 생년월일, 체류자격, 체류기간 만료일을 유출 항목으로 안내했습니다. 실제 유출된 정보는 개인마다 다릅니다.",
+        "my": "ဒီဇင်ဘာ ၂၉ ရက် ထုတ်ပြန်ချက်အရ Visa Portal မှာ ဗီဇာလျှောက်ထားတဲ့ မှတ်တမ်း ၃၅၂,၀၀၀ ခန့်၊ Hi Korea မှာ နေထိုင်ခွင့်မှတ်တမ်း ၃၄,၀၀၀ ခန့်နဲ့ အီလက်ထရွန်နစ် ခရီးသွားခွင့် (K-ETA) လျှောက်လွှာမှတ်တမ်း ၁၂,၀၀၀ ခန့် ပေါက်ကြားခဲ့တယ်လို့ ဝန်ကြီးဌာနက ခန့်မှန်းထားပါတယ်။ စုစုပေါင်း ၃၉၈,၀၀၀ ခန့်ဆိုတာ မှတ်တမ်းအရေအတွက်ပါ။ ထိခိုက်သူဦးရေ အတိအကျကို ဒီစာရင်းနဲ့ မသိနိုင်သေးပါဘူး။\n\nHi Korea က ဖော်ပြထားတဲ့ အချက်အလက်တွေထဲမှာ နိုင်ငံကူးလက်မှတ်နံပါတ်၊ နိုင်ငံသားဖြစ်မှု၊ မွေးသက္ကရာဇ်၊ နေထိုင်ခွင့်အမျိုးအစားနဲ့ နေထိုင်ခွင့်သက်တမ်း ကုန်ဆုံးရက်တို့ ပါပါတယ်။ တစ်ဦးချင်းစီ ပေါက်ကြားသွားတဲ့ အချက်အလက်တွေ ကွာနိုင်ပါတယ်။"
+      }
+    },
+    {
+      "title": {
+        "en": "How the official inquiry works",
+        "ko": "서울출입국·외국인청의 확인 절차",
+        "my": "ဆိုးလ်လူဝင်မှုကြီးကြပ်ရေးရုံးကို ဘယ်လိုမေးမလဲ"
+      },
+      "body": {
+        "en": "Open Hi Korea directly and find the December 28 notice titled 하이코리아(HiKOREA) 개인정보 유출 확인 절차 안내. It includes a Korean and English form. Follow the instructions there and verify the dedicated email address on that page before sending any information.\n\nThe office uses the contact details that received the notification to help check identity. It says it replies by email only when the information matches the Hi Korea record. A missing reply cannot confirm whether your data was exposed.",
+        "ko": "하이코리아에 직접 접속해 12월 28일 공지 ‘하이코리아(HiKOREA) 개인정보 유출 확인 절차 안내’를 찾으세요. 국문·영문 신청서가 첨부돼 있습니다. 정보를 보내기 전에 해당 공지에서 전용 이메일 주소와 제출 방법을 확인하세요.\n\n서울출입국·외국인청은 통지를 받은 이메일 주소나 휴대전화번호 등으로 본인 여부를 확인합니다. 하이코리아 등록 정보와 일치할 때만 이메일로 회신한다고 안내했습니다. 답장이 없다는 것만으로 유출 여부를 판단할 수는 없습니다.",
+        "my": "Hi Korea ဝက်ဘ်ဆိုက်ကို ကိုယ်တိုင်ဖွင့်ပြီး ဒီဇင်ဘာ ၂၈ ရက်စွဲနဲ့ “하이코리아(HiKOREA) 개인정보 유출 확인 절차 안내” ဆိုတဲ့ ကြေညာချက်ကို ရှာပါ။ ကိုရီးယားနဲ့ အင်္ဂလိပ် နှစ်ဘာသာပါတဲ့ လျှောက်လွှာပုံစံကို ပူးတွဲပေးထားပါတယ်။ ကိုယ်ရေးအချက်အလက်တွေ မပို့ခင် အဲဒီကြေညာချက်ထဲမှာ ဖော်ပြထားတဲ့ သီးသန့်အီးမေးလ်လိပ်စာနဲ့ ပေးပို့နည်းကို သေချာစစ်ပါ။\n\nအကြောင်းကြားစာ ရခဲ့တဲ့ အီးမေးလ်လိပ်စာ ဒါမှမဟုတ် ဖုန်းနံပါတ် စတဲ့အချက်တွေနဲ့ ကာယကံရှင် ဟုတ်မဟုတ် စစ်ဆေးပါတယ်။ Hi Korea မှာ မှတ်ပုံတင်ထားတဲ့ အချက်အလက်တွေနဲ့ ကိုက်ညီမှသာ အီးမေးလ်နဲ့ အကြောင်းပြန်မယ်လို့ ဆိုးလ်ရုံးက ပြောထားပါတယ်။ အကြောင်းမပြန်သေးတာတစ်ခုတည်းနဲ့ ကိုယ့်အချက်အလက် ပေါက်ကြားမှု ရှိမရှိ ဆုံးဖြတ်လို့ မရပါဘူး။"
+      }
+    },
+    {
+      "title": {
+        "en": "What changes for online services?",
+        "ko": "온라인 조회 서비스는 어떻게 달라지나요?",
+        "my": "အွန်လိုင်းဝန်ဆောင်မှုတွေ ဘာတွေပြောင်းမလဲ"
+      },
+      "body": {
+        "en": "The ministry said it had suspended guest services that allow information lookups and would restore them after strengthening identity checks. The December 30 release gave no reopening date. Check the latest notice for the specific service you need.\n\nThe ministry plans to integrate Hi Korea, the Visa Portal and the Social Integration Information Network during 2027–2029. The announcement describes a future project. It gives no instructions to move your account to another site.",
+        "ko": "법무부는 정보 조회가 가능한 비회원 서비스를 중단했으며 본인확인 절차 강화 등 보안 조치 후 재개할 예정이라고 밝혔습니다. 12월 30일 발표에는 재개 날짜가 없어 이용할 서비스별로 최신 공지를 확인해야 합니다.\n\n하이코리아, 비자포털, 사회통합정보망 등을 하나로 통합하는 사업은 2027~2029년에 걸쳐 추진할 계획입니다. 이번 발표에는 이용자가 다른 사이트로 계정을 옮기라는 안내가 없습니다.",
+        "my": "အကောင့်ဝင်စရာမလိုဘဲ အချက်အလက်ရှာကြည့်နိုင်တဲ့ ဝန်ဆောင်မှုတွေကို ခေတ္တရပ်ထားပြီး ကာယကံရှင် ဟုတ်မဟုတ် စစ်ဆေးတဲ့စနစ်ကို အားဖြည့်ပြီးမှ ပြန်ဖွင့်မယ်လို့ ဝန်ကြီးဌာနက ပြောထားပါတယ်။ ဒီဇင်ဘာ ၃၀ ရက် ထုတ်ပြန်ချက်မှာ ပြန်ဖွင့်မယ့်ရက် မပါဝင်လို့ ကိုယ်သုံးမယ့် ဝန်ဆောင်မှုရဲ့ နောက်ဆုံးကြေညာချက်ကို စစ်ဆေးပါ။\n\nHi Korea၊ Visa Portal နဲ့ လူမှုအသိုင်းအဝိုင်း ပေါင်းစည်းရေးဆိုင်ရာ ဝက်ဘ်ဆိုက် (사회통합정보망) တို့ကို ၂၀၂၇ ကနေ ၂၀၂၉ ခုနှစ်အတွင်း တစ်နေရာတည်းမှာ စုစည်းဖို့ စီစဉ်ထားပါတယ်။ အခုကြေညာချက်မှာ သုံးစွဲသူတွေကို တခြားဝက်ဘ်ဆိုက်တစ်ခုဆီ အကောင့်ပြောင်းဖို့ ညွှန်ကြားထားတာ မရှိပါဘူး။"
+      }
+    }
+  ],
+  "audience": {
+    "en": "Hi Korea users and people who have applied for visas or K-ETA. The inquiry instructions above come from the Hi Korea notice.",
+    "ko": "하이코리아 이용자와 비자 또는 K-ETA 신청자에게 관련된 소식입니다. 위 확인 절차는 하이코리아 공지 기준입니다.",
+    "my": "Hi Korea အသုံးပြုသူတွေ၊ ဗီဇာ ဒါမှမဟုတ် K-ETA လျှောက်ထားဖူးသူတွေအတွက်ပါ။ အထက်က စစ်ဆေးနည်းကတော့ Hi Korea ရဲ့ ကြေညာချက်အရ ဖြစ်ပါတယ်။"
+  },
+  "action": {
+    "en": "The ministry says its reply will never ask you to click a link, open an attachment or provide passwords or financial details. If a message asks for any of these, stop and check the official notice independently.",
+    "ko": "법무부는 회신에서 링크 클릭, 첨부파일 실행, 비밀번호나 금융정보 제공을 요구하지 않는다고 밝혔습니다. 이런 요청을 받으면 응하지 말고 공식 공지를 직접 열어 확인하세요.",
+    "my": "တရားရေးဝန်ကြီးဌာနရဲ့ အကြောင်းပြန်စာမှာ လင့်ခ်နှိပ်ခိုင်းတာ၊ ပူးတွဲဖိုင် ဖွင့်ခိုင်းတာ၊ စကားဝှက် ဒါမှမဟုတ် ငွေကြေးဆိုင်ရာ အချက်အလက်တွေ တောင်းတာမျိုး မလုပ်ပါဘူး။ အဲဒီလို တောင်းဆိုတဲ့စာ ရလာရင် မလုပ်ပေးဘဲ တရားဝင်ဝက်ဘ်ဆိုက်ကို ကိုယ်တိုင်ဖွင့်ပြီး ကြေညာချက်ကို ပြန်စစ်ပါ။"
+  },
+  "sourceAgency": "법무부",
+  "sourceTitle": "법무부, 출입국·이민행정 홈페이지 재구축 추진",
+  "source": "https://www.moj.go.kr/bbs/moj/182/613750/artclView.do",
+  "references": [
+    {
+      "label": "법무부 · 홈페이지 재구축 계획과 조회 서비스 조치 (PDF)",
+      "url": "https://www.immigration.go.kr/bbs/moj/182/503902/download.do"
+    },
+    {
+      "label": "법무부 · 출입국 홈페이지 개인정보 유출 관련 잠정 집계 (12월 29일)",
+      "url": "https://www.moj.go.kr/bbs/immigration/215/613702/artclView.do"
+    },
+    {
+      "label": "하이코리아 · 개인정보 유출 확인 절차 안내 및 신청서 (12월 28일)",
+      "url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=2050"
+    },
+    {
+      "label": "하이코리아 · 개인정보 유출등 추가 안내 (12월 23일)",
+      "url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=2047"
+    }
+  ]
+}
